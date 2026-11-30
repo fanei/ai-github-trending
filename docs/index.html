@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI GitHub 热榜雷达 · 每日增量与周报归档</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-muted: #f1f5f9;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --border: #e2e8f0;
+      --primary: #2563eb;
+      --primary-soft: #eff6ff;
+      --accent-green: #059669;
+      --accent-green-soft: #ecfdf5;
+      --accent-amber: #d97706;
+      --accent-amber-soft: #fffbeb;
+      --radius: 12px;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --surface: #111827;
+        --surface-muted: #1e293b;
+        --text: #f1f5f9;
+        --text-muted: #94a3b8;
+        --border: #1f2937;
+        --primary: #60a5fa;
+        --primary-soft: rgba(59, 130, 246, 0.14);
+        --accent-green: #34d399;
+        --accent-green-soft: rgba(16, 185, 129, 0.14);
+        --accent-amber: #fbbf24;
+        --accent-amber-soft: rgba(245, 158, 11, 0.14);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 24px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      margin: 0;
+      color: var(--text-muted);
+      font-size: 14px;
+    }
+    .header-actions {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .btn-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 500;
+    }
+    .btn-link:hover { border-color: var(--primary); color: var(--primary); }
+    select, input[type="search"] {
+      padding: 8px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 13px;
+      outline: none;
+    }
+    select:focus, input[type="search"]:focus { border-color: var(--primary); }
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .stat-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 16px;
+    }
+    .stat-label {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+    .stat-value {
+      font-size: 22px;
+      font-weight: 700;
+    }
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .pill {
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-muted);
+      font-size: 13px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .pill:hover { border-color: var(--primary); color: var(--text); }
+    .pill.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+      font-weight: 600;
+    }
+    .search-box { min-width: 240px; flex: 0 1 280px; }
+    .search-box input { width: 100%; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 14px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      transition: transform 0.12s ease, border-color 0.12s ease;
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      border-color: var(--primary);
+    }
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+    }
+    .repo-name {
+      font-size: 15px;
+      font-weight: 650;
+      color: var(--primary);
+      text-decoration: none;
+      word-break: break-word;
+    }
+    .repo-name:hover { text-decoration: underline; }
+    .delta-badge {
+      flex-shrink: 0;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: var(--accent-green-soft);
+      color: var(--accent-green);
+      white-space: nowrap;
+    }
+    .card-desc {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--text-muted);
+      flex: 1;
+    }
+    .card-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      color: var(--text-muted);
+      padding-top: 6px;
+      border-top: 1px solid var(--border);
+    }
+    .tag {
+      padding: 2px 8px;
+      border-radius: 6px;
+      background: var(--surface-muted);
+      color: var(--text);
+      font-weight: 500;
+    }
+    .tag-new {
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+    .tag-source {
+      background: var(--accent-amber-soft);
+      color: var(--accent-amber);
+    }
+    .empty {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 40px 20px;
+      color: var(--text-muted);
+      background: var(--surface);
+      border: 1px dashed var(--border);
+      border-radius: var(--radius);
+    }
+    footer {
+      margin-top: 36px;
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>AI GitHub 热榜雷达</h1>
+        <p class="subtitle" id="report-subtitle">正在加载最新报告...</p>
+      </div>
+      <div class="header-actions">
+        <select id="report-select" aria-label="选择期数"></select>
+        <a class="btn-link" id="md-link" href="https://github.com/fanei/ai-github-trending" target="_blank" rel="noopener">查看 Markdown 原文</a>
+        <a class="btn-link" href="https://github.com/fanei/ai-github-trending" target="_blank" rel="noopener">GitHub 仓库</a>
+      </div>
+    </header>
+
+    <section class="stats" id="stats"></section>
+
+    <div class="toolbar">
+      <div class="pills" id="category-pills"></div>
+      <div class="search-box">
+        <input type="search" id="search-input" placeholder="搜索项目名、简介或技术栈..." />
+      </div>
+    </div>
+
+    <main class="grid" id="cards-grid"></main>
+
+    <footer>
+      每日 09:30（Asia/Shanghai）增量去重更新 · 每周五 15:00 趋势周报 · 数据托管于 fanei/ai-github-trending
+    </footer>
+  </div>
+
+  <script>
+    let allData = null;
+    let currentReport = null;
+    let activeCategory = '全部';
+    let searchQuery = '';
+
+    function formatStars(n) {
+      if (n === null || n === undefined) return '';
+      if (n >= 1000) return (n / 1000).toFixed(1) + 'k ⭐';
+      return n + ' ⭐';
+    }
+
+    function escapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function renderStats(report) {
+      const items = report.items || [];
+      const ghDaily = items.filter(i => i.source === 'GitHub Trending').length;
+      const weeklyExtra = items.filter(i => i.source === 'GitHub Weekly').length;
+      const papers = items.filter(i => i.source === 'HF Daily Papers').length;
+      const hn = items.filter(i => i.source === 'Hacker News').length;
+
+      document.getElementById('stats').innerHTML = `
+        <div class="stat-card"><div class="stat-label">本期收录条目</div><div class="stat-value">${items.length}</div></div>
+        <div class="stat-card"><div class="stat-label">GitHub 日榜 AI</div><div class="stat-value">${ghDaily}</div></div>
+        <div class="stat-card"><div class="stat-label">近 7 天周榜补充</div><div class="stat-value">${weeklyExtra}</div></div>
+        <div class="stat-card"><div class="stat-label">论文开源 / HN 热点</div><div class="stat-value">${papers} / ${hn}</div></div>
+      `;
+    }
+
+    function renderPills(report) {
+      const cats = ['全部', ...Array.from(new Set((report.items || []).map(i => i.category)))];
+      const container = document.getElementById('category-pills');
+      container.innerHTML = cats.map(c => {
+        const count = c === '全部' ? report.items.length : report.items.filter(i => i.category === c).length;
+        return `<button class="pill ${c === activeCategory ? 'active' : ''}" data-cat="${escapeHtml(c)}">${escapeHtml(c)} (${count})</button>`;
+      }).join('');
+      container.querySelectorAll('.pill').forEach(btn => {
+        btn.addEventListener('click', () => {
+          activeCategory = btn.dataset.cat;
+          renderPills(currentReport);
+          renderCards(currentReport);
+        });
+      });
+    }
+
+    function renderCards(report) {
+      const q = searchQuery.trim().toLowerCase();
+      const filtered = (report.items || []).filter(item => {
+        if (activeCategory !== '全部' && item.category !== activeCategory) return false;
+        if (!q) return true;
+        return (
+          item.name.toLowerCase().includes(q) ||
+          (item.summary || '').toLowerCase().includes(q) ||
+          (item.language || '').toLowerCase().includes(q) ||
+          (item.category || '').toLowerCase().includes(q)
+        );
+      });
+
+      const grid = document.getElementById('cards-grid');
+      if (!filtered.length) {
+        grid.innerHTML = '<div class="empty">没有匹配的条目，换个分类或关键词试试。</div>';
+        return;
+      }
+
+      grid.innerHTML = filtered.map(item => `
+        <article class="card">
+          <div class="card-top">
+            <a class="repo-name" href="${escapeHtml(item.url)}" target="_blank" rel="noopener">${escapeHtml(item.name)}</a>
+            ${item.delta_label ? `<span class="delta-badge">${escapeHtml(item.delta_label)}</span>` : ''}
+          </div>
+          <p class="card-desc">${escapeHtml(item.summary)}</p>
+          <div class="card-meta">
+            ${item.is_new ? '<span class="tag tag-new">NEW</span>' : ''}
+            <span class="tag tag-source">${escapeHtml(item.source)}</span>
+            ${item.language ? `<span class="tag">${escapeHtml(item.language)}</span>` : ''}
+            ${item.stars ? `<span>${formatStars(item.stars)}</span>` : ''}
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function selectReport(id) {
+      currentReport = allData.reports.find(r => r.id === id) || allData.reports[0];
+      activeCategory = '全部';
+      document.getElementById('report-subtitle').textContent = currentReport.subtitle || currentReport.title;
+      if (currentReport.markdown_path) {
+        document.getElementById('md-link').href = `https://github.com/fanei/ai-github-trending/blob/main/${currentReport.markdown_path}`;
+      }
+      renderStats(currentReport);
+      renderPills(currentReport);
+      renderCards(currentReport);
+    }
+
+    async function init() {
+      try {
+        const res = await fetch('./data.json?t=' + Date.now());
+        allData = await res.json();
+        const select = document.getElementById('report-select');
+        select.innerHTML = allData.reports.map(r => `<option value="${escapeHtml(r.id)}">${escapeHtml(r.title)}</option>`).join('');
+        select.addEventListener('change', e => selectReport(e.target.value));
+        document.getElementById('search-input').addEventListener('input', e => {
+          searchQuery = e.target.value;
+          renderCards(currentReport);
+        });
+        selectReport(allData.reports[0].id);
+      } catch (err) {
+        document.getElementById('report-subtitle').textContent = '数据加载失败，请稍后刷新或查看 GitHub Markdown 原文。';
+        document.getElementById('cards-grid').innerHTML = `<div class="empty">${escapeHtml(err.message)}</div>`;
+      }
+    }
+
+    init();
+  </script>
+</body>
+</html>

@@ -1,11 +1,13 @@
 # AI GitHub 热榜追踪与趋势归档
 
+> **在线网页版（推荐直接浏览与分享）**：[https://fanei.github.io/ai-github-trending/](https://fanei.github.io/ai-github-trending/)
+
 每日汇总 GitHub Trending、Hacker News 与 Hugging Face Daily Papers 上的 **AI 热门开源项目**，按**增量去重**原则只突出新上榜及星数异动项目，每周五整理一次趋势周报，方便随时查阅与分享。
 
 ## 更新机制
 
-- **每日增量日报**：每天 `09:30`（Asia/Shanghai）更新，对比历史已收录列表，重点呈现新面孔与高速增长项目。
-- **每周趋势周报**：每周五 `15:00`（Asia/Shanghai）汇总本周主流方向、持续领跑与新晋黑马。
+- **每日增量日报**：每天 `09:30`（Asia/Shanghai）更新，对比历史已收录列表，重点呈现新面孔与高速增长项目，并同步更新网页版数据（`docs/data.json`）。
+- **每周趋势周报**：每周五 `15:00`（Asia/Shanghai）汇总本周主流方向、持续领跑与新晋黑马，并同步更新网页版数据。
 
 ## 最新一期
 
