@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T10:15:00+08:00",
+  "generated_at": "2026-12-01T11:00:00+08:00",
   "repo": "fanei/ai-github-trending",
   "latest_daily": "2026-12-01",
   "latest_weekly": null,
@@ -9,7 +9,7 @@
       "type": "daily",
       "date": "2026-12-01",
       "title": "2026-12-01 增量日报",
-      "subtitle": "增量去重：18 个语言分榜新晋 AI 项目 + 5 个星数异动 + 7 个 HN 开源/热点 + 11 篇论文开源（8 个昨日霸榜项目稳健留榜未重复展开）",
+      "subtitle": "增量去重：18 个语言分榜新晋 AI 项目 + 5 个星数异动 + 7 个 HN 开源/热点 + 11 篇论文开源（8 个昨日霸榜项目稳健留榜未重复展开） · 已接入「🎬 AI 视频生成 & 剪辑」专题",
       "markdown_path": "daily/2026-12-01.md",
       "items": [
         {
@@ -462,6 +462,171 @@
           "is_new": true,
           "source": "HF Daily Papers",
           "summary": "在保留预训练潜空间生成结构的前提下，仅对解码器进行生成时对抗微调。"
+        },
+        {
+          "name": "Lightricks/LTX-2.5",
+          "url": "https://huggingface.co/Lightricks/LTX-2.5",
+          "category": "🎬 AI 视频生成 & 剪辑",
+          "language": "Image-to-Video",
+          "stars": 14121,
+          "delta_label": "HF Trending 344",
+          "is_new": true,
+          "source": "HF Video Trending",
+          "summary": "Hugging Face 图生视频热度榜第一（307 万+ 下载），开源视频生成核心模型。"
+        },
+        {
+          "name": "Wan-AI/Wan2.2-TI2V-5B",
+          "url": "https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B",
+          "category": "🎬 AI 视频生成 & 剪辑",
+          "language": "Text-to-Video",
+          "stars": 1104,
+          "delta_label": "HF Trending 26",
+          "is_new": true,
+          "source": "HF Video Trending",
+          "summary": "通义万相 5B 轻量级文生/图生视频模型，HF 文生视频热度榜前列。"
+        },
+        {
+          "name": "apple/FastFrames-L",
+          "url": "https://huggingface.co/apple/FastFrames-L",
+          "category": "🎬 AI 视频生成 & 剪辑",
+          "language": "Text-to-Video",
+          "stars": 716,
+          "delta_label": "HF Trending 18.5",
+          "is_new": true,
+          "source": "HF Video Trending",
+          "summary": "Apple 发布的快速视频生成模型 FastFrames-L。"
+        },
+        {
+          "name": "Pika-Labs/Pika-H3-Flex",
+          "url": "https://huggingface.co/Pika-Labs/Pika-H3-Flex",
+          "category": "🎬 AI 视频生成 & 剪辑",
+          "language": "Image-to-Video",
+          "stars": 726,
+          "delta_label": "HF Trending 25",
+          "is_new": true,
+          "source": "HF Video Trending",
+          "summary": "Pika 开源的灵活图生视频模型（18 万+ 下载）。"
+        },
+        {
+          "name": "victor/LongCat-Video-Avatar-1.6",
+          "url": "https://huggingface.co/spaces/victor/LongCat-Video-Avatar-1.6",
+          "category": "🎬 AI 视频生成 & 剪辑",
+          "language": "Space",
+          "stars": 40,
+          "delta_label": "HF Space 13",
+          "is_new": true,
+          "source": "HF Video Trending",
+          "summary": "数字人视频驱动与口型合成在线演示 Space。"
+        },
+        {
+          "name": "heygen-com/hyperframes",
+          "url": "https://github.com/heygen-com/hyperframes",
+          "category": "🎬 AI 视频生成 & 剪辑",
+          "language": "TypeScript",
+          "stars": 93461,
+          "delta_label": "93.5k★",
+          "is_new": true,
+          "source": "GitHub Video",
+          "summary": "HeyGen 开源 AI 视频编辑器：支持用 Claude Code / Codex / Studio 写 HTML 渲染 MP4。"
+        },
+        {
+          "name": "OpenMontageInc/OpenMontage",
+          "url": "https://github.com/OpenMontageInc/OpenMontage",
+          "category": "🎬 AI 视频生成 & 剪辑",
+          "language": "Python",
+          "stars": 84638,
+          "delta_label": "84.6k★",
+          "is_new": true,
+          "source": "GitHub Video",
+          "summary": "开源 Agentic 视频制作系统（12 条产线 + 100+ 工具 + 700+ Skill）。"
+        },
+        {
+          "name": "browser-use/video-use",
+          "url": "https://github.com/browser-use/video-use",
+          "category": "🎬 AI 视频生成 & 剪辑",
+          "language": "Python",
+          "stars": 31774,
+          "delta_label": "31.8k★",
+          "is_new": true,
+          "source": "GitHub Video",
+          "summary": "用 Coding Agent 自动完成视频剪辑的开源工具。"
+        },
+        {
+          "name": "Vincentwei1021/video-shotcraft",
+          "url": "https://github.com/Vincentwei1021/video-shotcraft",
+          "category": "🎬 AI 视频生成 & 剪辑",
+          "language": "TypeScript",
+          "stars": 23848,
+          "delta_label": "23.8k★",
+          "is_new": true,
+          "source": "GitHub Video",
+          "summary": "面向 Claude Code & Codex 的 Remotion 产品宣传片 Skill，支持节奏卡点与剪映导出。"
+        },
+        {
+          "name": "kajisho5/ffmpeg-skill",
+          "url": "https://github.com/kajisho5/ffmpeg-skill",
+          "category": "🎬 AI 视频生成 & 剪辑",
+          "language": "Python",
+          "stars": 12705,
+          "delta_label": "12.7k★",
+          "is_new": true,
+          "source": "GitHub Video",
+          "summary": "面向 Coding Agent 的本地 FFmpeg 视频剪辑 MCP 与 42 个工具。"
+        },
+        {
+          "name": "openfilm/openfilm",
+          "url": "https://github.com/openfilm/openfilm",
+          "category": "🎬 AI 视频生成 & 剪辑",
+          "language": "TypeScript",
+          "stars": 9953,
+          "delta_label": "10.0k★ 新星",
+          "is_new": true,
+          "source": "GitHub Video",
+          "summary": "把任意 Coding Agent 变成可编辑修改的视频制作 Agent（2026-10 新建）。"
+        },
+        {
+          "name": "wide-trace/open-higgsfield",
+          "url": "https://github.com/wide-trace/open-higgsfield",
+          "category": "🎬 AI 视频生成 & 剪辑",
+          "language": "TypeScript",
+          "stars": 7357,
+          "delta_label": "7.4k★ 新星",
+          "is_new": true,
+          "source": "GitHub Video",
+          "summary": "开源图/视频多模型统一生成工作室（2026-08 新建）。"
+        },
+        {
+          "name": "LearnPrompt/awesome-seedance",
+          "url": "https://github.com/LearnPrompt/awesome-seedance",
+          "category": "🎬 AI 视频生成 & 剪辑",
+          "language": "Markdown",
+          "stars": 2712,
+          "delta_label": "2.7k★ 新星",
+          "is_new": true,
+          "source": "GitHub Video",
+          "summary": "Seedance 2.5/2.0 实证提示词案例库与 80+ 可安装 AI 视频 Skills。"
+        },
+        {
+          "name": "andyhuo520/digital-human-koubo",
+          "url": "https://github.com/andyhuo520/digital-human-koubo",
+          "category": "🎬 AI 视频生成 & 剪辑",
+          "language": "Python",
+          "stars": 2290,
+          "delta_label": "2.3k★ 新星",
+          "is_new": true,
+          "source": "GitHub Video",
+          "summary": "单张照片生成数字人口播视频 + 5 种剪辑风格与 48 个包装组件 Agent Skill。"
+        },
+        {
+          "name": "haziqahmedqasmi/PeakCut",
+          "url": "https://github.com/haziqahmedqasmi/PeakCut",
+          "category": "🎬 AI 视频生成 & 剪辑",
+          "language": "Python",
+          "stars": 2098,
+          "delta_label": "2.1k★ 新星",
+          "is_new": true,
+          "source": "GitHub Video",
+          "summary": "自托管长视频/直播 AI 高光自动切片工具（2026-11 新建）。"
         }
       ]
     },

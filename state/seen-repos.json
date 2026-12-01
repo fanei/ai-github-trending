@@ -306,6 +306,96 @@
       "last_seen": "2026-12-01",
       "stars": null,
       "source": "hf-daily-papers"
+    },
+    "Lightricks/LTX-2.5": {
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "stars": 14121,
+      "source": "HF Video Trending"
+    },
+    "Wan-AI/Wan2.2-TI2V-5B": {
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "stars": 1104,
+      "source": "HF Video Trending"
+    },
+    "apple/FastFrames-L": {
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "stars": 716,
+      "source": "HF Video Trending"
+    },
+    "Pika-Labs/Pika-H3-Flex": {
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "stars": 726,
+      "source": "HF Video Trending"
+    },
+    "victor/LongCat-Video-Avatar-1.6": {
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "stars": 40,
+      "source": "HF Video Trending"
+    },
+    "heygen-com/hyperframes": {
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "stars": 93461,
+      "source": "GitHub Video"
+    },
+    "OpenMontageInc/OpenMontage": {
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "stars": 84638,
+      "source": "GitHub Video"
+    },
+    "browser-use/video-use": {
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "stars": 31774,
+      "source": "GitHub Video"
+    },
+    "Vincentwei1021/video-shotcraft": {
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "stars": 23848,
+      "source": "GitHub Video"
+    },
+    "kajisho5/ffmpeg-skill": {
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "stars": 12705,
+      "source": "GitHub Video"
+    },
+    "openfilm/openfilm": {
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "stars": 9953,
+      "source": "GitHub Video"
+    },
+    "wide-trace/open-higgsfield": {
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "stars": 7357,
+      "source": "GitHub Video"
+    },
+    "LearnPrompt/awesome-seedance": {
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "stars": 2712,
+      "source": "GitHub Video"
+    },
+    "andyhuo520/digital-human-koubo": {
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "stars": 2290,
+      "source": "GitHub Video"
+    },
+    "haziqahmedqasmi/PeakCut": {
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "stars": 2098,
+      "source": "GitHub Video"
     }
   }
 }
