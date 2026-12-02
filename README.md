@@ -2,7 +2,7 @@
 
 > **在线网页版（推荐直接浏览与分享）**：[https://fanei.github.io/ai-github-trending/](https://fanei.github.io/ai-github-trending/)
 
-每日汇总 GitHub Trending、Hacker News 与 Hugging Face Daily Papers 上的 **AI 热门开源项目**，按**增量去重**原则只突出新上榜及星数异动项目，每周五整理一次趋势周报，方便随时查阅与分享。
+每日汇总 GitHub Trending、Hacker News、Hugging Face Daily Papers 上的 **AI 热门开源项目**，并持续追踪 **🎬 AI 视频生成 & 剪辑** 垂直赛道，按**增量去重**原则只突出新上榜及星数异动项目，每周五整理一次趋势周报，方便随时查阅与分享。
 
 ## 更新机制
 
@@ -11,20 +11,21 @@
 
 ## 最新一期
 
-- **最新日报**：[2026-12-01（增量更新：18 个语言分榜新 AI 项目 + 5 个星数异动 + HN/论文新品）](daily/2026-12-01.md)
+- **最新日报**：[2026-12-02（增量更新：7 个 GitHub 分榜新 AI 项目 + 7 个星数异动 + Amazon Ergo/Ty 1.0 + 11 篇论文开源 + 🎬 视频赛道爆发）](daily/2026-12-02.md)
 - **最新周报**：*将在本周五（2026-12-04 15:00）生成首期周报*
 
-### 2026-12-01 精选速览
+### 2026-12-02 精选速览
 
-- **Coding Agent 与 SDD 规范开发新品**：[anomalyco/opencode](https://github.com/anomalyco/opencode)（+271⭐）、[github/spec-kit](https://github.com/github/spec-kit)（+249⭐）、[earendil-works/pi](https://github.com/earendil-works/pi)（+216⭐）、[colbymchenry/codegraph](https://github.com/colbymchenry/codegraph)（+123⭐）、[Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec)（+97⭐）
-- **Agent 工具链与本地模型应用**：[FlashML-org/FreeVideo](https://github.com/FlashML-org/FreeVideo)（+207⭐，8GB 显存跑 MiniMax H3）、[p-e-w/heretic](https://github.com/p-e-w/heretic)（+158⭐）、[microsoft/markitdown](https://github.com/microsoft/markitdown)（+149⭐）、[google-research/paper-orchestra](https://github.com/google-research/paper-orchestra)（+123⭐）
-- **星数明显异动**：[elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)（突破 30k，+1,516⭐）、[jingyaogong/minimind](https://github.com/jingyaogong/minimind)（+681⭐，日增幅近翻倍）、[google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)（+571⭐，+72% 加速）
-- **HN 与论文开源**：[QuixiAI/nvdriver](https://github.com/QuixiAI/nvdriver)（HN 榜首 803 pts，Rust 开源 Nvidia 驱动）、[anthropics/formal-math](https://github.com/anthropics/formal-math)（166 pts）、[google-deepmind/MultiVerse](https://github.com/google-deepmind/MultiVerse)、[lipzh5/VV-OPD](https://github.com/lipzh5/VV-OPD)
+- **GitHub 语言分榜新面孔**：[pytorch/torchtitan](https://github.com/pytorch/torchtitan)（+12⭐，PyTorch 原生大模型训练平台）、[samuelgursky/davinci-resolve-mcp](https://github.com/samuelgursky/davinci-resolve-mcp)（+21⭐，达芬奇 MCP）、[vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend)（昇腾 NPU vLLM 插件）、[tianma-if/edgeever](https://github.com/tianma-if/edgeever)（AI 原生笔记+MCP）、[croffasia/itsaplan](https://github.com/croffasia/itsaplan)（人机协同项目管理）、[twentyhq/twenty](https://github.com/twentyhq/twenty)、[appwrite/appwrite](https://github.com/appwrite/appwrite)
+- **星数明显异动与里程碑**：[p-e-w/heretic](https://github.com/p-e-w/heretic)（+520⭐，日增幅暴涨 +229% 致敬逝世作者）、[elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)（+1,587⭐ 领跑总榜）、[cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)（+897⭐，+69% 加速）、[zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)（突破 20k，+799⭐）、[mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance) & [superdesigndev/treg](https://github.com/superdesigndev/treg)（双双突破 10k）
+- **HN 与论文开源**：[Amazon Ergo](https://www.aboutamazon.com/amazon-ergo)（HN #2 · 990 pts 开放权重模型）、[Ty 1.0](https://astral.sh/blog/ty-1.0)（446 pts · Rust 极速 Python 类型检查器）、[TokenWave-AI/NL2Repo-Pro](https://github.com/TokenWave-AI/NL2Repo-Pro)（15 upvotes）、[armenjeddi/memryoshka](https://github.com/armenjeddi/memryoshka)（13 upvotes）、[chandar-lab/Sampler-Replay](https://github.com/chandar-lab/Sampler-Replay)（13 upvotes）
+- **🎬 AI 视频生成 & 剪辑赛道**：[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)（+711⭐）与 [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)（+701⭐）双双暴涨；新晋收录 [hypit-ai/hypit](https://github.com/hypit-ai/hypit)（32.0k⭐）、[nexu-io/openmotion](https://github.com/nexu-io/openmotion)（18.2k⭐）、[nihui/h3-ncnn-vulkan](https://github.com/nihui/h3-ncnn-vulkan)（1.2k⭐）、[agentnativeinc/v2](https://github.com/agentnativeinc/v2)（618⭐）及 HF MiniMax-H3 量化/风格迁移生态
 
 ## 历史归档
 
 ### 日报（Daily）
-- [2026-12-01](daily/2026-12-01.md) — 增量日报（18 个 GitHub 分榜新 AI 项目 + 5 个星数异动 + 4 个 HN 开源/热点 + 11 篇论文开源）
+- [2026-12-02](daily/2026-12-02.md) — 增量日报（7 个分榜新 AI 项目 + 7 个星数异动 + HN 热点 + 11 篇论文开源 + 🎬 视频赛道增量）
+- [2026-12-01](daily/2026-12-01.md) — 增量日报（18 个 GitHub 分榜新 AI 项目 + 5 个星数异动 + 4 个 HN 开源/热点 + 11 篇论文开源 + 🎬 视频基线）
 - [2026-11-30](daily/2026-11-30.md) — 基线建档（13 个 GitHub Trending AI 项目 + 5 个论文开源项目 + HN 讨论）
 
 ### 周报（Weekly）
