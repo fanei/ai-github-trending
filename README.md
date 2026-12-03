@@ -11,19 +11,19 @@
 
 ## 最新一期
 
-- **最新日报**：[2026-12-02（增量更新：7 个 GitHub 分榜新 AI 项目 + 7 个星数异动 + Amazon Ergo/Ty 1.0 + 11 篇论文开源 + 🎬 视频赛道爆发）](daily/2026-12-02.md)
+- **最新日报**：[2026-12-03（增量更新：Airflow 新晋 + 8 个星数异动/里程碑 + HN Truss/太空数据中心 + 9 篇论文开源 + 🎬 LTX-2.5 翻倍与 17 个新晋视频项目）](daily/2026-12-03.md)
 - **最新周报**：*将在本周五（2026-12-04 15:00）生成首期周报*
 
-### 2026-12-02 精选速览
+### 2026-12-03 精选速览
 
-- **GitHub 语言分榜新面孔**：[pytorch/torchtitan](https://github.com/pytorch/torchtitan)（+12⭐，PyTorch 原生大模型训练平台）、[samuelgursky/davinci-resolve-mcp](https://github.com/samuelgursky/davinci-resolve-mcp)（+21⭐，达芬奇 MCP）、[vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend)（昇腾 NPU vLLM 插件）、[tianma-if/edgeever](https://github.com/tianma-if/edgeever)（AI 原生笔记+MCP）、[croffasia/itsaplan](https://github.com/croffasia/itsaplan)（人机协同项目管理）、[twentyhq/twenty](https://github.com/twentyhq/twenty)、[appwrite/appwrite](https://github.com/appwrite/appwrite)
-- **星数明显异动与里程碑**：[p-e-w/heretic](https://github.com/p-e-w/heretic)（+520⭐，日增幅暴涨 +229% 致敬逝世作者）、[elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)（+1,587⭐ 领跑总榜）、[cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)（+897⭐，+69% 加速）、[zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)（突破 20k，+799⭐）、[mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance) & [superdesigndev/treg](https://github.com/superdesigndev/treg)（双双突破 10k）
-- **HN 与论文开源**：[Amazon Ergo](https://www.aboutamazon.com/amazon-ergo)（HN #2 · 990 pts 开放权重模型）、[Ty 1.0](https://astral.sh/blog/ty-1.0)（446 pts · Rust 极速 Python 类型检查器）、[TokenWave-AI/NL2Repo-Pro](https://github.com/TokenWave-AI/NL2Repo-Pro)（15 upvotes）、[armenjeddi/memryoshka](https://github.com/armenjeddi/memryoshka)（13 upvotes）、[chandar-lab/Sampler-Replay](https://github.com/chandar-lab/Sampler-Replay)（13 upvotes）
-- **🎬 AI 视频生成 & 剪辑赛道**：[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)（+711⭐）与 [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)（+701⭐）双双暴涨；新晋收录 [hypit-ai/hypit](https://github.com/hypit-ai/hypit)（32.0k⭐）、[nexu-io/openmotion](https://github.com/nexu-io/openmotion)（18.2k⭐）、[nihui/h3-ncnn-vulkan](https://github.com/nihui/h3-ncnn-vulkan)（1.2k⭐）、[agentnativeinc/v2](https://github.com/agentnativeinc/v2)（618⭐）及 HF MiniMax-H3 量化/风格迁移生态
+- **GitHub 语言分榜与星数异动**：[apache/airflow](https://github.com/apache/airflow)（47,817⭐，Python 分榜新晋 MLOps 调度基础设施）；[elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)（+1,595⭐ 四连冠加速领跑）、[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)（突破 **70k**）、[p-e-w/heretic](https://github.com/p-e-w/heretic)（突破 **45k**）、[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)（净增 +906⭐ 持续加速）、[microsoft/markitdown](https://github.com/microsoft/markitdown)（199.5k⭐ 逼近 20 万星）、[vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend)（日增幅 +267%）
+- **HN 与论文开源**：[finiteloop/truss](https://github.com/finiteloop/truss)（598⭐ · 专为 Agent 编写优化的 Rust 编程语言）、[Guitarist-Tools/guitarist.tools](https://github.com/Guitarist-Tools/guitarist.tools)（音轨分离+NAM）、Nvidia×SpaceX 太空数据中心（961 评论）；HF Daily Papers 9 篇附开源仓库（[HengguangZhou/on-evaluating-user-simulators](https://github.com/HengguangZhou/on-evaluating-user-simulators)、[xingsixue123/Group-Evolution](https://github.com/xingsixue123/Group-Evolution)、[vicky157/causal-repair](https://github.com/vicky157/causal-repair)、[TilemahosAravanis/MySAM](https://github.com/TilemahosAravanis/MySAM) 等）
+- **🎬 AI 视频生成 & 剪辑赛道**：HF 上 [Lightricks/LTX-2.5](https://huggingface.co/Lightricks/LTX-2.5) Trending 翻倍飙升至 **358**、[Ashmotv/H3-Style-Transfer-LoRA](https://huggingface.co/Ashmotv/H3-Style-Transfer-LoRA) 暴涨 +193% 至 **117**，新晋 MCP 视频 Spaces（`wan2-2-fp8da-aoti` 等）；GitHub 上 [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)（+795⭐ 破 21k）、[nihui/h3-ncnn-vulkan](https://github.com/nihui/h3-ncnn-vulkan)（+211⭐ 单日 +17.2%），新晋收录 `MoneyPrinterTurbo`、`Toonflow-app`、`huobao-drama`、`HKUDS/ViMax`、`lumreels` 等 17 个活跃视频开源项目
 
 ## 历史归档
 
 ### 日报（Daily）
+- [2026-12-03](daily/2026-12-03.md) — 增量日报（Airflow 新晋 + 8 个异动/里程碑 + HN Truss + 9 篇论文开源 + 🎬 视频赛道 LTX-2.5 翻倍与 17 个新项目）
 - [2026-12-02](daily/2026-12-02.md) — 增量日报（7 个分榜新 AI 项目 + 7 个星数异动 + HN 热点 + 11 篇论文开源 + 🎬 视频赛道增量）
 - [2026-12-01](daily/2026-12-01.md) — 增量日报（18 个 GitHub 分榜新 AI 项目 + 5 个星数异动 + 4 个 HN 开源/热点 + 11 篇论文开源 + 🎬 视频基线）
 - [2026-11-30](daily/2026-11-30.md) — 基线建档（13 个 GitHub Trending AI 项目 + 5 个论文开源项目 + HN 讨论）
