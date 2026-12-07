@@ -30,6 +30,8 @@ jobs:
     env:
       TZ: Asia/Shanghai
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      INPUT_FORCE: ${{ inputs.force }}
+      INPUT_DATE: ${{ inputs.date }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
 
@@ -44,27 +46,28 @@ jobs:
 
       - name: Run daily trending pipeline
         run: |
-          ARGS=""
-          if [ "${{ inputs.force }}" = "true" ]; then
-            ARGS="$ARGS --force"
+          ARGS=()
+          if [ "$INPUT_FORCE" = "true" ]; then
+            ARGS+=(--force)
           fi
-          if [ -n "${{ inputs.date }}" ]; then
-            ARGS="$ARGS --date ${{ inputs.date }}"
+          if [ -n "$INPUT_DATE" ]; then
+            ARGS+=(--date "$INPUT_DATE")
           fi
-          python3 scripts/daily.py $ARGS
+          python3 scripts/daily.py "${ARGS[@]}"
 
       - name: Validate JSON outputs
         run: |
           python3 -m json.tool state/seen-repos.json > /dev/null
           python3 -m json.tool docs/data.json > /dev/null
+          python3 scripts/generate_site.py
 
       - name: Commit and push report if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add daily/ state/seen-repos.json docs/data.json README.md
+          git add daily/ state/seen-repos.json docs/data.json docs/index.html docs/report-*.html docs/sitemap.xml README.md
           if ! git diff --cached --quiet; then
-            REPORT_DATE="${{ inputs.date }}"
+            REPORT_DATE="$INPUT_DATE"
             if [ -z "$REPORT_DATE" ]; then
               REPORT_DATE="$(date +%Y-%m-%d)"
             fi
