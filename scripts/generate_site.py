@@ -29,8 +29,11 @@ def report_page(report: dict) -> str:
         category = esc(item.get("category", ""))
         bits = [category, esc(item.get("language", "")), esc(item.get("delta_label", ""))]
         stars = item.get("stars")
-        if stars is not None:
-            bits.append(f"{stars:,} ⭐" if isinstance(stars, int) else esc(stars))
+        raw_source = str(item.get("source") or "")
+        if stars is not None and raw_source != "Hacker News":
+            label = "赞" if (raw_source.startswith("Hugging Face") or (raw_source.startswith("HF ") and raw_source != "HF Daily Papers")) else "⭐"
+            value = f"{stars:,}" if isinstance(stars, int) else esc(stars)
+            bits.append(f"{value} {label}")
         bits = [x for x in bits if x]
         link = f'<a href="{url}" rel="noopener noreferrer">{name}</a>' if url else name
         cards.append(f'<article><h2>{link}</h2><p>{desc}</p><p class="meta">{ " · ".join(bits) }{ " · " if bits else ""}{source}</p></article>')
