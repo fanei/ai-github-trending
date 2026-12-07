@@ -3,7 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AI GitHub 热榜雷达 · 每日增量与周报归档</title>
+  <title>AI GitHub 热榜雷达｜AI 项目每日趋势与周报</title>
+  <meta name="description" content="AI GitHub 热榜雷达整理每日 GitHub Trending AI 项目、星数异动及每周趋势摘要，提供项目简介、来源与历史日报周报归档。">
+  <link rel="canonical" href="https://fanei.github.io/ai-github-trending/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="AI GitHub 热榜雷达｜AI 项目每日趋势与周报">
+  <meta property="og:description" content="整理每日 GitHub Trending AI 项目、星数异动及每周趋势摘要，提供历史日报周报归档。">
+  <meta property="og:url" content="https://fanei.github.io/ai-github-trending/">
   <style>
     :root {
       --bg: #f8fafc;
@@ -250,6 +256,7 @@
       <div>
         <h1>AI GitHub 热榜雷达</h1>
         <p class="subtitle" id="report-subtitle">正在加载最新报告...</p>
+        <p class="subtitle">按日报与周报汇总公开数据中的 AI 相关项目、项目简介及趋势变动；可搜索与筛选本期条目，也可浏览历史报告。数据来自项目列出的公开来源，不构成完整的 GitHub 项目目录。</p>
       </div>
       <div class="header-actions">
         <select id="report-select" aria-label="选择期数"></select>
@@ -269,6 +276,17 @@
 
     <main class="grid" id="cards-grid"></main>
 
+    <nav aria-label="报告归档" id="report-archive"><h2>日报与周报归档</h2><p>选择任一期查看独立静态报告页面：</p><ul>
+<li><a href="report-2026-12-07.html">2026-12-07 增量日报</a> — 10 个新晋 AI 项目（icm-architect +2,723⭐、basalt、OmniRoute）+ 17 个里程碑异动（markitdown 正式破 20 万星、orca +2,219⭐）+ 🎬 Apple FastFrames-L &amp; 18 个视频新项目</li>
+<li><a href="report-2026-12-06.html">2026-12-06 增量日报</a> — 17 个新晋 AI 项目（awesome-design-md +1,600⭐、Infisical 登顶、karpathy/autoresearch 入榜）+ 15 个里程碑异动（markitdown 距 20 万星仅差 58 星）+ 🎬 视频赛道 h3-ncnn-vulkan 涨 14.4% &amp; Editkin 破千星</li>
+<li><a href="report-2026-12-05.html">2026-12-05 增量日报</a> — 增量洗榜：22 个新晋 AI 项目上榜（stablyai/orca +2,327⭐、mattpocock/skills 登顶、openworker/openui 上榜）+ 7 个里程碑异动 + 12 篇 HF 论文开源 + 🎬 视频赛道 MiniMax-H3-INT4 &amp; 11 个新项目</li>
+<li><a href="report-2026-W49.html">2026-W49 趋势周报（11/30 – 12/04）</a> — Agent Skills &amp; MCP 标准化爆发 · Claude-BugHunter 五连冠（+5,794⭐）· stitch-skills / nod / obsidian-skills 周榜领跑 · 44 篇论文开源 · 🎬 LTX-2.5 / MiniMax-H3 与 Agent 视频剪辑专题</li>
+<li><a href="report-2026-12-04.html">2026-12-04 增量日报</a> — 增量去重：11 个星数异动/里程碑（last30days 破 80k / minimind 破 75k / mastra 破 30k）+ HN MiniMax-M4/Prelude 9B + 8 篇论文开源 + 🎬 视频赛道 LTX-2.5 冲至 367 &amp; 6 个新晋项目</li>
+<li><a href="report-2026-12-03.html">2026-12-03 增量日报</a> — 增量去重：Python 分榜新晋 Airflow + 8 个星数异动/里程碑 + HN Truss/太空数据中心 + 9 篇论文开源 + 🎬 视频赛道 LTX-2.5 热度翻倍</li>
+<li><a href="report-2026-12-02.html">2026-12-02 增量日报</a> — 增量去重：7 个语言分榜新晋 AI 项目 + 7 个星数异动/里程碑 + 5 个 HN 热点 + 11 篇论文开源 + 🎬 视频赛道爆发（28 项新晋/飙升）</li>
+<li><a href="report-2026-12-01.html">2026-12-01 增量日报</a> — 增量去重：18 个语言分榜新晋 AI 项目 + 5 个星数异动 + 7 个 HN 开源/热点 + 11 篇论文开源（8 个昨日霸榜项目稳健留榜未重复展开） · 已接入「🎬 AI 视频生成 &amp; 剪辑」专题</li>
+<li><a href="report-2026-11-30.html">2026-11-30 日报（基线建档）</a> — 首次多源基线汇总：13 个 GitHub Trending AI 项目 + 5 个论文开源 + 3 个 HN 热点 + 近 7 天周榜补充</li>
+    </ul></nav>
     <footer>
       每日 09:30（Asia/Shanghai）增量去重更新 · 每周五 15:00 趋势周报 · 数据托管于 fanei/ai-github-trending
     </footer>
@@ -379,6 +397,8 @@
         allData = await res.json();
         const select = document.getElementById('report-select');
         select.innerHTML = allData.reports.map(r => `<option value="${escapeHtml(r.id)}">${escapeHtml(r.title)}</option>`).join('');
+        const archive = document.getElementById('report-archive');
+        archive.innerHTML = '<h2>日报与周报归档</h2><p>选择任一期查看独立静态报告页面：</p><ul>' + allData.reports.map(r => `<li><a href="report-${encodeURIComponent(r.id)}.html">${escapeHtml(r.title)}</a> — ${escapeHtml(r.subtitle || '')}</li>`).join('') + '</ul>';
         select.addEventListener('change', e => selectReport(e.target.value));
         document.getElementById('search-input').addEventListener('input', e => {
           searchQuery = e.target.value;
