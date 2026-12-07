@@ -11,19 +11,20 @@
 
 ## 最新一期
 
-- **最新日报**：[2026-12-06（17 个新晋 AI 项目 / awesome-design-md +1,600⭐ / stablyai/orca +1,670⭐ / markitdown 距 20 万星仅差 58 星 + 🎬 h3-ncnn-vulkan 涨 14.4% & 15 个视频新项目）](daily/2026-12-06.md)
+- **最新日报**：[2026-12-07（10 个新晋 AI 项目 / markitdown 破 20 万星 / stablyai/orca +2,219⭐ / icm-architect +2,723⭐ + 🎬 Apple FastFrames-L & 18 个视频新项目）](daily/2026-12-07.md)
 - **最新周报**：[2026-W49（11/30 – 12/04：Agent Skills & MCP 爆发、Claude-BugHunter 五连冠 +5,794⭐、HN MiniMax-M4/Prelude 9B + 🎬 LTX-2.5/MiniMax-H3 与 Agent 视频剪辑专题）](weekly/2026-W49.md)
 
-### 2026-12-06 精选速览
+### 2026-12-07 精选速览
 
-- **GitHub 新晋项目**：[VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)（134,851⭐，**+1,600⭐** 总榜日增第一）、[Infisical/infisical](https://github.com/Infisical/infisical)（31,983⭐，+499⭐ 总榜/TS 双料 #1）、[Niko1221/Strata](https://github.com/Niko1221/Strata)（52,029⭐，+804⭐）、[debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)（123,555⭐，+756⭐）、[karpathy/autoresearch](https://github.com/karpathy/autoresearch)（101,420⭐）、[unslothai/unsloth](https://github.com/unslothai/unsloth)（81,229⭐，总榜 #3）、[jundot/omlx](https://github.com/jundot/omlx)（24,491⭐，总榜 #2）等 **17 个** AI 开源项目首次进入日报收录
-- **星数异动与里程碑**：[stablyai/orca](https://github.com/stablyai/orca)（158,314⭐，净增 **+1,670⭐** 连续两日领跑增量）、[thesysdev/openui](https://github.com/thesysdev/openui)（18,244⭐，净增 **+958⭐**）、[mattpocock/skills](https://github.com/mattpocock/skills)（340,513⭐，突破 **34 万星**）、[microsoft/markitdown](https://github.com/microsoft/markitdown)（199,942⭐，**距 20 万星仅差 58 星**）
-- **HN 与论文动态**：[Anthropic & OpenAI 密码学联合声明](https://www.anthropic.com/news/joint-statement-cryptography)（881 pts · 647 comments）、[Mistral Vibe](https://mistral.ai/products/vibe/)（320 pts · 超大型代码库 Coding Agent）、[qichat.ai](https://qichat.ai/)（WebGPU 流式运行 Gemma 4）；HF Daily Papers 周日暂未上新，昨日 [phai-lab/ViewNext](https://github.com/phai-lab/ViewNext) 升至 88⭐（+30⭐）
-- **🎬 AI 视频生成 & 剪辑赛道**：HF 上 [Lightricks/LTX-2.5](https://huggingface.co/Lightricks/LTX-2.5)（14,355 likes）稳居榜首，[Pika-Labs/Pika-H3-Flex](https://huggingface.co/Pika-Labs/Pika-H3-Flex) 与 `Minimax-H3-Sulphur3` 融合版冲入 I2V 前十；GitHub 上 [nihui/h3-ncnn-vulkan](https://github.com/nihui/h3-ncnn-vulkan)（**+14.4%** 破 2,100 星）、[Hao0321/Editkin](https://github.com/Hao0321/Editkin)（**+33.2%** 破千星）、[kaomei/stickman-video-director](https://github.com/kaomei/stickman-video-director)（破 **1 万星**），新晋收录 `FastVideo`、`OpenChatCut`、`auto-subs`、`LocalMiniDrama` 等 **15 个**视频开源项目
+- **GitHub 新晋项目**：[RinDig/icm-architect](https://github.com/RinDig/icm-architect)（7,406⭐，**+2,723⭐** 总榜最高日增）、[jesdga95/basalt](https://github.com/jesdga95/basalt)（3,472⭐，+304⭐ Blackwell 本地推理引擎）、[cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)（92,644⭐，+221⭐ 开源 AI Gateway）、[every-app/open-seo](https://github.com/every-app/open-seo)（29,904⭐，+161⭐）、[openclaw/openclaw](https://github.com/openclaw/openclaw)（395,745⭐）等 **10 个** AI 开源项目首次进入日报收录
+- **星数异动与里程碑**：[microsoft/markitdown](https://github.com/microsoft/markitdown)（200,123⭐，**正式突破 20 万星里程碑**）、[stablyai/orca](https://github.com/stablyai/orca)（160,533⭐，净增 **+2,219⭐** 突破 16 万星并连续三日领跑增量）、[Niko1221/Strata](https://github.com/Niko1221/Strata)（54,123⭐，净增 **+2,094⭐** 登顶总榜 #1）、[thesysdev/openui](https://github.com/thesysdev/openui)（19,406⭐，净增 **+1,162⭐**）
+- **HN 与论文动态**：[腾讯混元 HY-Math 开源数学研究助手](https://hy.tencent.ai/research/hymath?langVersion=en)（790 pts）、[LLM UI 坏味道](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb)（759 pts）、[Local models are good enough now](https://www.potluria.com/blog/local-models-are-good-enough-now)（528 pts · 417 comments）；HF Daily Papers 中 [phai-lab/ViewNext](https://github.com/phai-lab/ViewNext) 突破 **100⭐**（101⭐）
+- **🎬 AI 视频生成 & 剪辑赛道**：HF 上 [apple/FastFrames-L](https://huggingface.co/apple/FastFrames-L) 与 [nvidia/MiniMax-H3-NVFP4](https://huggingface.co/nvidia/MiniMax-H3-NVFP4) 新晋冲入 T2V 前十，[sfumato-ai/MiniMax-H3-INT4](https://huggingface.co/sfumato-ai/MiniMax-H3-INT4) 下载量翻倍至 **11.9 万+**；GitHub 上 [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)（+440⭐）、[Hao0321/Editkin](https://github.com/Hao0321/Editkin)（+22.0%）、[Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI)（破 3.8 万星）、[jub0t/Concat](https://github.com/jub0t/Concat)（破 2.5 万星），新晋收录 `cinecode`、`aid-studio`、`OpenMOSS/MOVA`、`Maestro` 等 **18 个**视频开源项目
 
 ## 历史归档
 
 ### 日报（Daily）
+- [2026-12-07](daily/2026-12-07.md) — 增量日报（10 个新晋 AI 项目 / markitdown 破 20 万星 / stablyai/orca +2,219⭐ / icm-architect +2,723⭐ + 🎬 视频赛道 18 个新项目）
 - [2026-12-06](daily/2026-12-06.md) — 增量日报（17 个新晋 AI 项目 / awesome-design-md +1,600⭐ / stablyai/orca +1,670⭐ / markitdown 距 20 万星仅差 58 星 + 🎬 视频赛道 15 个新项目）
 - [2026-12-05](daily/2026-12-05.md) — 增量日报（22 个新晋 AI 项目 / stablyai/orca +2,327⭐ / mattpocock/skills 登顶 + 12 篇论文开源 + 🎬 MiniMax-H3-INT4 & 11 个视频新项目）
 - [2026-12-04](daily/2026-12-04.md) — 增量日报（11 个星数异动/里程碑 + HN MiniMax-M4/Prelude 9B + 8 篇论文开源 + 🎬 LTX-2.5 冲至 367 & 6 个新晋视频项目）
