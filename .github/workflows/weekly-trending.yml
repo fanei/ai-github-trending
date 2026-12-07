@@ -1,0 +1,72 @@
+name: Weekly AI GitHub Trends
+
+on:
+  schedule:
+    # Friday 15:00 Asia/Shanghai (UTC+8) = Friday 07:00 UTC
+    - cron: '0 7 * * 5'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Overwrite existing weekly report if already generated'
+        required: false
+        type: boolean
+        default: false
+      date:
+        description: 'Optional reference date (YYYY-MM-DD, defaults to Asia/Shanghai today)'
+        required: false
+        type: string
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ai-trending-repo-write
+  cancel-in-progress: false
+
+jobs:
+  weekly-report:
+    runs-on: ubuntu-latest
+    env:
+      TZ: Asia/Shanghai
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run weekly trends pipeline
+        run: |
+          ARGS=""
+          if [ "${{ inputs.force }}" = "true" ]; then
+            ARGS="$ARGS --force"
+          fi
+          if [ -n "${{ inputs.date }}" ]; then
+            ARGS="$ARGS --date ${{ inputs.date }}"
+          fi
+          python3 scripts/weekly.py $ARGS
+
+      - name: Validate JSON outputs
+        run: |
+          python3 -m json.tool docs/data.json > /dev/null
+
+      - name: Commit and push weekly report if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add weekly/ docs/data.json README.md
+          if ! git diff --cached --quiet; then
+            REPORT_WEEK="$(date +%G-W%V)"
+            git commit -m "chore(weekly): update AI GitHub trends report for ${REPORT_WEEK}"
+            git pull --rebase origin main
+            git push
+          else
+            echo "No changes to commit."
+          fi

@@ -1,0 +1,76 @@
+name: Daily AI GitHub Trending
+
+on:
+  schedule:
+    # 09:30 Asia/Shanghai (UTC+8) = 01:30 UTC
+    - cron: '30 1 * * *'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Overwrite existing daily report if already generated'
+        required: false
+        type: boolean
+        default: false
+      date:
+        description: 'Optional target date (YYYY-MM-DD, defaults to Asia/Shanghai today)'
+        required: false
+        type: string
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ai-trending-repo-write
+  cancel-in-progress: false
+
+jobs:
+  daily-report:
+    runs-on: ubuntu-latest
+    env:
+      TZ: Asia/Shanghai
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run daily trending pipeline
+        run: |
+          ARGS=""
+          if [ "${{ inputs.force }}" = "true" ]; then
+            ARGS="$ARGS --force"
+          fi
+          if [ -n "${{ inputs.date }}" ]; then
+            ARGS="$ARGS --date ${{ inputs.date }}"
+          fi
+          python3 scripts/daily.py $ARGS
+
+      - name: Validate JSON outputs
+        run: |
+          python3 -m json.tool state/seen-repos.json > /dev/null
+          python3 -m json.tool docs/data.json > /dev/null
+
+      - name: Commit and push report if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add daily/ state/seen-repos.json docs/data.json README.md
+          if ! git diff --cached --quiet; then
+            REPORT_DATE="${{ inputs.date }}"
+            if [ -z "$REPORT_DATE" ]; then
+              REPORT_DATE="$(date +%Y-%m-%d)"
+            fi
+            git commit -m "chore(daily): update AI GitHub trending report for ${REPORT_DATE}"
+            git pull --rebase origin main
+            git push
+          else
+            echo "No changes to commit."
+          fi
