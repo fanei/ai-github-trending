@@ -2,8 +2,8 @@ name: Weekly AI GitHub Trends
 
 on:
   schedule:
-    # Friday 15:00 Asia/Shanghai (UTC+8) = Friday 07:00 UTC
-    - cron: '0 7 * * 5'
+    - cron: '0 15 * * 5'
+      timezone: Asia/Shanghai
   workflow_dispatch:
     inputs:
       force:
