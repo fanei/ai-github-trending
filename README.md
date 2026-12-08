@@ -11,19 +11,20 @@
 
 ## 最新一期
 
-- **最新日报**：[2026-12-07（10 个新晋 AI 项目 / markitdown 破 20 万星 / stablyai/orca +2,219⭐ / icm-architect +2,723⭐ + 🎬 Apple FastFrames-L & 18 个视频新项目）](daily/2026-12-07.md)
+- **最新日报**：[2026-12-08（14 个新晋 AI 项目 / 18 个异动 + 🎬 17 个视频新项目）](daily/2026-12-08.md)
 - **最新周报**：[2026-W49（11/30 – 12/04：Agent Skills & MCP 爆发、Claude-BugHunter 五连冠 +5,794⭐、HN MiniMax-M4/Prelude 9B + 🎬 LTX-2.5/MiniMax-H3 与 Agent 视频剪辑专题）](weekly/2026-W49.md)
 
-### 2026-12-07 精选速览
+### 2026-12-08 精选速览
 
-- **GitHub 新晋项目**：[RinDig/icm-architect](https://github.com/RinDig/icm-architect)（7,406⭐，**+2,723⭐** 总榜最高日增）、[jesdga95/basalt](https://github.com/jesdga95/basalt)（3,472⭐，+304⭐ Blackwell 本地推理引擎）、[cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)（92,644⭐，+221⭐ 开源 AI Gateway）、[every-app/open-seo](https://github.com/every-app/open-seo)（29,904⭐，+161⭐）、[openclaw/openclaw](https://github.com/openclaw/openclaw)（395,745⭐）等 **10 个** AI 开源项目首次进入日报收录
-- **星数异动与里程碑**：[microsoft/markitdown](https://github.com/microsoft/markitdown)（200,123⭐，**正式突破 20 万星里程碑**）、[stablyai/orca](https://github.com/stablyai/orca)（160,533⭐，净增 **+2,219⭐** 突破 16 万星并连续三日领跑增量）、[Niko1221/Strata](https://github.com/Niko1221/Strata)（54,123⭐，净增 **+2,094⭐** 登顶总榜 #1）、[thesysdev/openui](https://github.com/thesysdev/openui)（19,406⭐，净增 **+1,162⭐**）
-- **HN 与论文动态**：[腾讯混元 HY-Math 开源数学研究助手](https://hy.tencent.ai/research/hymath?langVersion=en)（790 pts）、[LLM UI 坏味道](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb)（759 pts）、[Local models are good enough now](https://www.potluria.com/blog/local-models-are-good-enough-now)（528 pts · 417 comments）；HF Daily Papers 中 [phai-lab/ViewNext](https://github.com/phai-lab/ViewNext) 突破 **100⭐**（101⭐）
-- **🎬 AI 视频生成 & 剪辑赛道**：HF 上 [apple/FastFrames-L](https://huggingface.co/apple/FastFrames-L) 与 [nvidia/MiniMax-H3-NVFP4](https://huggingface.co/nvidia/MiniMax-H3-NVFP4) 新晋冲入 T2V 前十，[sfumato-ai/MiniMax-H3-INT4](https://huggingface.co/sfumato-ai/MiniMax-H3-INT4) 下载量翻倍至 **11.9 万+**；GitHub 上 [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)（+440⭐）、[Hao0321/Editkin](https://github.com/Hao0321/Editkin)（+22.0%）、[Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI)（破 3.8 万星）、[jub0t/Concat](https://github.com/jub0t/Concat)（破 2.5 万星），新晋收录 `cinecode`、`aid-studio`、`OpenMOSS/MOVA`、`Maestro` 等 **18 个**视频开源项目
+- **GitHub 新晋项目**：[magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)、[tt-a1i/archify](https://github.com/tt-a1i/archify)、[jackwener/OpenCLI](https://github.com/jackwener/OpenCLI)、[langbot-app/LangBot](https://github.com/langbot-app/LangBot) 等共 **14 个** AI 开源项目首次进入日报收录
+- **星数异动与里程碑**：[stablyai/orca](https://github.com/stablyai/orca)（+3,192⭐）、[Niko1221/Strata](https://github.com/Niko1221/Strata)（+2,290⭐）、[VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)（+2,064⭐）
+- **HN 与论文动态**：[Cohere Transcribe 2: Open-Weight Speech Recognition](https://cohere.com/blog/transcribe-2)（268 pts）、[What AI math is like: a look into the sub-n-log-n multiplication algorithm](https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html)（241 pts）；HF Daily Papers 收录 **12 篇**附开源仓库论文
+- **🎬 AI 视频生成 & 剪辑赛道**：[Wan-AI/Wan2.2-TI2V-5B](https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B)、[Relic-Studios/DWD-UltraFrame](https://huggingface.co/Relic-Studios/DWD-UltraFrame)、[upscayl/upscayl](https://github.com/upscayl/upscayl)、[ffroliva/gflow-cli](https://github.com/ffroliva/gflow-cli) 等（HF 热门模型 12 个 / 视频新项目 17 个）
 
 ## 历史归档
 
 ### 日报（Daily）
+- [2026-12-08](daily/2026-12-08.md) — 增量日报（14 个新晋 AI 项目 / 18 个异动 + 🎬 17 个视频新项目）
 - [2026-12-07](daily/2026-12-07.md) — 增量日报（10 个新晋 AI 项目 / markitdown 破 20 万星 / stablyai/orca +2,219⭐ / icm-architect +2,723⭐ + 🎬 视频赛道 18 个新项目）
 - [2026-12-06](daily/2026-12-06.md) — 增量日报（17 个新晋 AI 项目 / awesome-design-md +1,600⭐ / stablyai/orca +1,670⭐ / markitdown 距 20 万星仅差 58 星 + 🎬 视频赛道 15 个新项目）
 - [2026-12-05](daily/2026-12-05.md) — 增量日报（22 个新晋 AI 项目 / stablyai/orca +2,327⭐ / mattpocock/skills 登顶 + 12 篇论文开源 + 🎬 MiniMax-H3-INT4 & 11 个视频新项目）
