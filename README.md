@@ -11,20 +11,20 @@
 
 ## 最新一期
 
-- **最新日报**：[2026-12-09（0 个新晋 AI 项目 / 18 个异动 + 🎬 1 个视频新项目）](daily/2026-12-09.md)
+- **最新日报**：[2026-12-09（0 个新晋 AI 项目 / 18 个异动 + 🎬 0 个视频新项目）](daily/2026-12-09.md)
 - **最新周报**：[2026-W49（11/30 – 12/04：Agent Skills & MCP 爆发、Claude-BugHunter 五连冠 +5,794⭐、HN MiniMax-M4/Prelude 9B + 🎬 LTX-2.5/MiniMax-H3 与 Agent 视频剪辑专题）](weekly/2026-W49.md)
 
 ### 2026-12-09 精选速览
 
 - **GitHub 新晋项目**：今日热榜暂无首次收录新面孔，焦点集中于已收录项目的星数异动
-- **星数异动与里程碑**：[stablyai/orca](https://github.com/stablyai/orca)（+7,361⭐）、[VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)（+2,958⭐）、[mattpocock/skills](https://github.com/mattpocock/skills)（+1,892⭐）
-- **HN 与论文动态**：[Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)（1038 pts）、[On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end)（860 pts）；HF Daily Papers 收录 **12 篇**附开源仓库论文
-- **🎬 AI 视频生成 & 剪辑赛道**：[Relic-Studios/DWD-UltraFrame](https://huggingface.co/Relic-Studios/DWD-UltraFrame)、[Wan-AI/Wan2.2-TI2V-5B](https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B)、[Forget-C/Jellyfish](https://github.com/Forget-C/Jellyfish) 等（HF 热门模型 12 个 / 视频新项目 1 个）
+- **星数异动与里程碑**：[stablyai/orca](https://github.com/stablyai/orca)（+7,410⭐）、[VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)（+2,966⭐）、[mattpocock/skills](https://github.com/mattpocock/skills)（+1,907⭐）
+- **HN 与论文动态**：[Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)（1044 pts）、[On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end)（865 pts）；HF Daily Papers 收录 **12 篇**附开源仓库论文
+- **🎬 AI 视频生成 & 剪辑赛道**：[Relic-Studios/DWD-UltraFrame](https://huggingface.co/Relic-Studios/DWD-UltraFrame)、[Wan-AI/Wan2.2-TI2V-5B](https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B) 等（HF 热门模型 12 个 / 视频新项目 0 个）
 
 ## 历史归档
 
 ### 日报（Daily）
-- [2026-12-09](daily/2026-12-09.md) — 增量日报（0 个新晋 AI 项目 / 18 个异动 + 🎬 1 个视频新项目）
+- [2026-12-09](daily/2026-12-09.md) — 增量日报（0 个新晋 AI 项目 / 18 个异动 + 🎬 0 个视频新项目）
 - [2026-12-08](daily/2026-12-08.md) — 增量日报（14 个新晋 AI 项目 / 18 个异动 + 🎬 17 个视频新项目）
 - [2026-12-07](daily/2026-12-07.md) — 增量日报（10 个新晋 AI 项目 / markitdown 破 20 万星 / stablyai/orca +2,219⭐ / icm-architect +2,723⭐ + 🎬 视频赛道 18 个新项目）
 - [2026-12-06](daily/2026-12-06.md) — 增量日报（17 个新晋 AI 项目 / awesome-design-md +1,600⭐ / stablyai/orca +1,670⭐ / markitdown 距 20 万星仅差 58 星 + 🎬 视频赛道 15 个新项目）

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T16:59:37+08:00",
+  "generated_at": "2026-12-09T17:13:17+08:00",
   "repo": "fanei/ai-github-trending",
   "latest_daily": "2026-12-09",
   "latest_weekly": "2026-W49",
@@ -9,7 +9,7 @@
       "type": "daily",
       "date": "2026-12-09",
       "title": "2026-12-09 增量日报",
-      "subtitle": "0 个新晋 AI 项目 + 18 个星数异动 + 🎬 1 个视频新项目",
+      "subtitle": "今日AI开源聚焦智能体技能生态与本地模型高效推理，Agent生态工具与硬件加速方案持续引爆社区。",
       "markdown_path": "daily/2026-12-09.md",
       "items": [
         {
@@ -17,110 +17,110 @@
           "url": "https://github.com/stablyai/orca",
           "category": "星数异动",
           "language": "TypeScript",
-          "stars": 167894,
-          "delta_label": "+7,361 净增",
+          "stars": 167943,
+          "delta_label": "+7,410 净增",
           "is_new": false,
           "source": "GitHub",
-          "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remot..."
+          "summary": "允许用户使用自有订阅运行由多Bot组成的智能体集群的端到端运行环境。"
         },
         {
           "name": "VoltAgent/awesome-design-md",
           "url": "https://github.com/VoltAgent/awesome-design-md",
           "category": "星数异动",
           "language": "Unknown",
-          "stars": 137809,
-          "delta_label": "+2,958 净增",
+          "stars": 137817,
+          "delta_label": "+2,966 净增",
           "is_new": false,
           "source": "GitHub",
-          "summary": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a mat..."
+          "summary": "收集主流品牌设计系统的DESIGN.md分析文件，供编码智能体直接生成匹配UI。"
         },
         {
           "name": "mattpocock/skills",
           "url": "https://github.com/mattpocock/skills",
           "category": "星数异动",
           "language": "Shell",
-          "stars": 343208,
-          "delta_label": "+1,892 净增",
+          "stars": 343223,
+          "delta_label": "+1,907 净增",
           "is_new": false,
           "source": "GitHub",
-          "summary": "Skills for Real Engineers. Straight from my .agents directory."
+          "summary": "直取自作者.agents目录的实用工程级智能体技能集合。"
         },
         {
           "name": "nextlevelbuilder/ui-ux-pro-max-skill",
           "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
           "category": "星数异动",
           "language": "Python",
-          "stars": 161400,
-          "delta_label": "+1,435 净增",
+          "stars": 161404,
+          "delta_label": "+1,439 净增",
           "is_new": false,
           "source": "GitHub",
-          "summary": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
+          "summary": "提供跨平台专业UI/UX设计智能与规范的AI技能工具。"
         },
         {
           "name": "obra/superpowers",
           "url": "https://github.com/obra/superpowers",
           "category": "星数异动",
           "language": "Shell",
-          "stars": 335186,
-          "delta_label": "+1,228 净增",
+          "stars": 335194,
+          "delta_label": "+1,236 净增",
           "is_new": false,
           "source": "GitHub",
-          "summary": "An agentic skills framework & software development methodology that works."
+          "summary": "一套真正高效的智能体技能框架与软件开发方法论。"
         },
         {
           "name": "mvanhorn/last30days-skill",
           "url": "https://github.com/mvanhorn/last30days-skill",
           "category": "星数异动",
           "language": "Python",
-          "stars": 82570,
-          "delta_label": "+1,086 净增",
+          "stars": 82572,
+          "delta_label": "+1,088 净增",
           "is_new": false,
           "source": "GitHub",
-          "summary": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sou..."
+          "summary": "聚合全网15+信源的顶级智能体社交搜索引擎与深度调研Skill。"
         },
         {
           "name": "anomalyco/opencode",
           "url": "https://github.com/anomalyco/opencode",
           "category": "星数异动",
           "language": "TypeScript",
-          "stars": 231932,
-          "delta_label": "+1,030 净增",
+          "stars": 231934,
+          "delta_label": "+1,032 净增",
           "is_new": false,
           "source": "GitHub",
-          "summary": "The open source coding agent."
+          "summary": "面向开发者的开源编码智能体系统，提升代码生成与工程开发效率。"
         },
         {
           "name": "github/spec-kit",
           "url": "https://github.com/github/spec-kit",
           "category": "星数异动",
           "language": "Python",
-          "stars": 154674,
-          "delta_label": "+975 净增",
+          "stars": 154677,
+          "delta_label": "+978 净增",
           "is_new": false,
           "source": "GitHub",
-          "summary": "💫 Toolkit to help you get started with SDD or any other process!"
+          "summary": "帮助开发者快速上手规格驱动开发（SDD）及相关工程流程的工具包。"
         },
         {
           "name": "tt-a1i/archify",
           "url": "https://github.com/tt-a1i/archify",
           "category": "星数异动",
           "language": "JavaScript",
-          "stars": 106495,
-          "delta_label": "+903 净增",
+          "stars": 106498,
+          "delta_label": "+906 净增",
           "is_new": false,
           "source": "GitHub",
-          "summary": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video an..."
+          "summary": "将任意想法、计划或代码库转化为交互式图表与架构诊断的AI技能。"
         },
         {
           "name": "firecrawl/firecrawl",
           "url": "https://github.com/firecrawl/firecrawl",
           "category": "星数异动",
           "language": "TypeScript",
-          "stars": 218501,
-          "delta_label": "+880 净增",
+          "stars": 218506,
+          "delta_label": "+885 净增",
           "is_new": false,
           "source": "GitHub",
-          "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library..."
+          "summary": "让智能体更聪明的基础知识库设施，无缝连接网络与多样化数据源。"
         },
         {
           "name": "earendil-works/pi",
@@ -131,139 +131,139 @@
           "delta_label": "+848 净增",
           "is_new": false,
           "source": "GitHub",
-          "summary": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI"
+          "summary": "全功能AI智能体工具包，提供统一LLM API、代理循环与终端界面及编码CLI。"
+        },
+        {
+          "name": "Panniantong/Agent-Reach",
+          "url": "https://github.com/Panniantong/Agent-Reach",
+          "category": "星数异动",
+          "language": "Python",
+          "stars": 118881,
+          "delta_label": "+748 (日榜) 净增",
+          "is_new": false,
+          "source": "GitHub Trending",
+          "summary": "赋予AI智能体联网搜索与读取主流社媒平台能力的零API费用CLI工具。"
         },
         {
           "name": "ggml-org/llama.cpp",
           "url": "https://github.com/ggml-org/llama.cpp",
           "category": "星数异动",
           "language": "C++",
-          "stars": 138391,
-          "delta_label": "+739 净增",
+          "stars": 138394,
+          "delta_label": "+742 净增",
           "is_new": false,
           "source": "GitHub",
-          "summary": "LLM inference in C/C++"
+          "summary": "纯C/C++实现的高效LLM本地推理框架，支持各类硬件加速。"
         },
         {
           "name": "Shubhamsaboo/awesome-llm-apps",
           "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
           "category": "星数异动",
           "language": "Python",
-          "stars": 147373,
-          "delta_label": "+476 净增",
+          "stars": 147375,
+          "delta_label": "+478 净增",
           "is_new": false,
           "source": "GitHub",
-          "summary": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source."
+          "summary": "收录100+开源AI智能体、Agent Skills与RAG应用的精选合集。"
+        },
+        {
+          "name": "Infisical/infisical",
+          "url": "https://github.com/Infisical/infisical",
+          "category": "星数异动",
+          "language": "TypeScript",
+          "stars": 33439,
+          "delta_label": "+418 (日榜) 净增",
+          "is_new": false,
+          "source": "GitHub Trending",
+          "summary": "用于安全管理密钥、证书、访问控制及AI智能体的开源统一平台。"
         },
         {
           "name": "microsoft/markitdown",
           "url": "https://github.com/microsoft/markitdown",
           "category": "星数异动",
           "language": "Python",
-          "stars": 200514,
-          "delta_label": "+391 净增",
+          "stars": 200516,
+          "delta_label": "+393 净增",
           "is_new": false,
           "source": "GitHub",
-          "summary": "Python tool for converting files and office documents to Markdown."
+          "summary": "微软开源的Python工具，可将各类文件与Office文档高效转换为Markdown格式。"
         },
         {
           "name": "colbymchenry/codegraph",
           "url": "https://github.com/colbymchenry/codegraph",
           "category": "星数异动",
           "language": "TypeScript",
-          "stars": 79901,
-          "delta_label": "+391 净增",
+          "stars": 79903,
+          "delta_label": "+393 净增",
           "is_new": false,
           "source": "GitHub",
-          "summary": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilo..."
+          "summary": "支持多主流AI编码工具的100%本地预索引代码知识图谱。"
         },
         {
           "name": "PaddlePaddle/PaddleOCR",
           "url": "https://github.com/PaddlePaddle/PaddleOCR",
           "category": "星数异动",
           "language": "Python",
-          "stars": 94065,
-          "delta_label": "+263 净增",
+          "stars": 94066,
+          "delta_label": "+264 净增",
           "is_new": false,
           "source": "GitHub",
-          "summary": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/..."
-        },
-        {
-          "name": "cheaper-inference/OmniRoute",
-          "url": "https://github.com/cheaper-inference/OmniRoute",
-          "category": "星数异动",
-          "language": "TypeScript",
-          "stars": 93094,
-          "delta_label": "+254 净增",
-          "is_new": false,
-          "source": "GitHub",
-          "summary": "~11.8B free tokens a month. 423 providers, 66 with free access. 284 free models. One OpenAI-compatible endpoint. Smart routing, quota-awa..."
-        },
-        {
-          "name": "datawhalechina/hello-agents",
-          "url": "https://github.com/datawhalechina/hello-agents",
-          "category": "星数异动",
-          "language": "Python",
-          "stars": 89506,
-          "delta_label": "+248 净增",
-          "is_new": false,
-          "source": "GitHub",
-          "summary": "📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程"
+          "summary": "轻量级、强大的OCR工具包，将图像与PDF结构化数据无缝桥接至LLM。"
         },
         {
           "name": "Nano Banana 3",
           "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
           "category": "HN 热点",
           "language": "Discussion",
-          "stars": 1038,
-          "delta_label": "1038 pts · 498 cmt",
+          "stars": 1044,
+          "delta_label": "1044 pts · 498 cmt",
           "is_new": true,
           "source": "Hacker News",
-          "summary": "Nano Banana 3"
+          "summary": "HN热门讨论项目Nano Banana 3，引发社区关于前沿AI应用的高热关注。"
         },
         {
           "name": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
           "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
           "category": "HN 热点",
           "language": "Discussion",
-          "stars": 860,
-          "delta_label": "860 pts · 566 cmt",
+          "stars": 865,
+          "delta_label": "865 pts · 568 cmt",
           "is_new": true,
           "source": "Hacker News",
-          "summary": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”"
+          "summary": "聚焦唐纳德·高德纳讲座《Claude与计算机程序设计艺术》，探讨AI时代的编程思维。"
         },
         {
           "name": "State of AI, 2026",
           "url": "https://openrouter.ai/state-of-ai/2026",
           "category": "HN 热点",
           "language": "Discussion",
-          "stars": 451,
-          "delta_label": "451 pts · 150 cmt",
+          "stars": 456,
+          "delta_label": "456 pts · 152 cmt",
           "is_new": true,
           "source": "Hacker News",
-          "summary": "State of AI, 2026"
+          "summary": "2026年AI发展现状年度盘点，引发社区对技术突破与落地瓶颈的深度思考。"
         },
         {
           "name": "Local LLM development is here?",
           "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
           "category": "HN 热点",
           "language": "Discussion",
-          "stars": 359,
-          "delta_label": "359 pts · 328 cmt",
+          "stars": 361,
+          "delta_label": "361 pts · 329 cmt",
           "is_new": true,
           "source": "Hacker News",
-          "summary": "Local LLM development is here?"
+          "summary": "探讨本地大模型开发时代是否已经全面到来的热点技术讨论。"
         },
         {
           "name": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
           "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
           "category": "HN 热点",
           "language": "Discussion",
-          "stars": 341,
-          "delta_label": "341 pts · 129 cmt",
+          "stars": 342,
+          "delta_label": "342 pts · 132 cmt",
           "is_new": true,
           "source": "Hacker News",
-          "summary": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad"
+          "summary": "探讨密码学研究中限制LLM使用的负面影响与安全边界的争议话题。"
         },
         {
           "name": "Copilot Fusion",
@@ -271,10 +271,10 @@
           "category": "HN 热点",
           "language": "Discussion",
           "stars": 200,
-          "delta_label": "200 pts · 120 cmt",
+          "delta_label": "200 pts · 121 cmt",
           "is_new": true,
           "source": "Hacker News",
-          "summary": "Copilot Fusion"
+          "summary": "聚焦Copilot Fusion的技术演进与开发者生态集成的讨论。"
         },
         {
           "name": "AMAP-ML/ECOS",
@@ -285,7 +285,7 @@
           "delta_label": "👍 21 · 25⭐",
           "is_new": false,
           "source": "HF Daily Papers",
-          "summary": "ECOS stabilizes on-policy self-distillation by calibrating extrapolated targets to control generation entropy, improving task performance..."
+          "summary": "ECOS提出探索校准的在线自蒸馏方法，通过控制生成熵稳定策略训练并提升跨种子稳定性。"
         },
         {
           "name": "WillWu111/MiniMax-H3-on-Ascend-NPUs",
@@ -296,18 +296,29 @@
           "delta_label": "👍 8 · 24⭐",
           "is_new": false,
           "source": "HF Daily Papers",
-          "summary": "We propose Ascend-H3, a full-stack acceleration framework for MiniMax-H3 on NPU, involving sparse kernel designs, generation pipelines, p..."
+          "summary": "针对昇腾NPU提出MiniMax-H3全栈加速框架Ascend-H3，利用视频稀疏注意力实现高效部署。"
         },
         {
           "name": "TaobaoTmall-AlgorithmProducts/WearAct",
           "url": "https://github.com/TaobaoTmall-AlgorithmProducts/WearAct",
           "category": "论文开源",
           "language": "Paper",
-          "stars": 18,
-          "delta_label": "👍 19 · 18⭐",
+          "stars": 19,
+          "delta_label": "👍 19 · 19⭐",
           "is_new": false,
           "source": "HF Daily Papers",
-          "summary": "WearAct is a streaming, high-quality, interactive virtual try-on framework that combines multi-task training with event-guided streaming..."
+          "summary": "WearAct提出流式、高质量、交互式视频虚拟试穿框架，结合强化学习建模用户与服装的交互。"
+        },
+        {
+          "name": "naver-ai/metro-mesh",
+          "url": "https://github.com/naver-ai/metro-mesh",
+          "category": "论文开源",
+          "language": "Paper",
+          "stars": 13,
+          "delta_label": "👍 35 · 13⭐",
+          "is_new": false,
+          "source": "HF Daily Papers",
+          "summary": "MetroMesh提出基于几何锚定掩码体素补全的城市网格生成方法，实现稀疏航拍视角的城市重建。"
         },
         {
           "name": "aitu-tech/LiteVA",
@@ -315,29 +326,18 @@
           "category": "论文开源",
           "language": "Paper",
           "stars": 13,
-          "delta_label": "👍 25 · 13⭐",
+          "delta_label": "👍 26 · 13⭐",
           "is_new": false,
           "source": "HF Daily Papers",
-          "summary": "A compact task-conditioned vision-action policy with a pretrained ConvNeXt V2 Atto encoder, mixture-of-transformers fusion, flow-matching..."
-        },
-        {
-          "name": "naver-ai/metro-mesh",
-          "url": "https://github.com/naver-ai/metro-mesh",
-          "category": "论文开源",
-          "language": "Paper",
-          "stars": 12,
-          "delta_label": "👍 35 · 12⭐",
-          "is_new": false,
-          "source": "HF Daily Papers",
-          "summary": "Reconstructing city meshes from aerial images typically relies on per-scene optimization, which requires dense observations and is repeat..."
+          "summary": "LiteVA提出紧凑型任务条件视觉-动作策略，在实时工业机械臂操控仿真中超越大型VLA基线。"
         },
         {
           "name": "mbzuai-pai/RiboLoop",
           "url": "https://github.com/mbzuai-pai/RiboLoop",
           "category": "论文开源",
           "language": "Paper",
-          "stars": 12,
-          "delta_label": "👍 15 · 12⭐",
+          "stars": 13,
+          "delta_label": "👍 15 · 13⭐",
           "is_new": false,
           "source": "HF Daily Papers",
           "summary": "RiboLoop, a parameter-efficient RNA foundation model with shared Transformer layers, achieves top zero-shot RNA property prediction and r..."
@@ -414,7 +414,7 @@
           "category": "🎬 AI 视频生成 & 剪辑",
           "language": "HF Space",
           "stars": 377,
-          "delta_label": "Space #2 (score 129)",
+          "delta_label": "Space #2 (score 128)",
           "is_new": true,
           "source": "Hugging Face Spaces",
           "summary": "Hugging Face 视频生成 / 超分体验空间"
@@ -436,43 +436,10 @@
           "category": "🎬 AI 视频生成 & 剪辑",
           "language": "HF Space",
           "stars": 441,
-          "delta_label": "Space #7 (score 85)",
+          "delta_label": "Space #7 (score 84)",
           "is_new": false,
           "source": "Hugging Face Spaces",
           "summary": "Hugging Face 视频生成 / 超分体验空间"
-        },
-        {
-          "name": "Anil-matcha/Open-Generative-AI",
-          "url": "https://github.com/Anil-matcha/Open-Generative-AI",
-          "category": "🎬 AI 视频生成 & 剪辑",
-          "language": "JavaScript",
-          "stars": 38336,
-          "delta_label": "净增 +334",
-          "is_new": false,
-          "source": "GitHub",
-          "summary": "Uncensored AI Image & Video Generator — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No..."
-        },
-        {
-          "name": "mutonby/openshorts",
-          "url": "https://github.com/mutonby/openshorts",
-          "category": "🎬 AI 视频生成 & 剪辑",
-          "language": "Python",
-          "stars": 10377,
-          "delta_label": "净增 +90",
-          "is_new": false,
-          "source": "GitHub",
-          "summary": "Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. S..."
-        },
-        {
-          "name": "Forget-C/Jellyfish",
-          "url": "https://github.com/Forget-C/Jellyfish",
-          "category": "🎬 AI 视频生成 & 剪辑",
-          "language": "Python",
-          "stars": 7615,
-          "delta_label": "新晋视频项目",
-          "is_new": true,
-          "source": "GitHub Search",
-          "summary": "开源 AI短剧生成与短剧制作工作台，支持剧本拆解、短剧分镜、角色一致性管理和视频生成。Open-source AI short drama studio for storyboarding and video generation."
         }
       ]
     },
