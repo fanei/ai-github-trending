@@ -16,7 +16,7 @@ def _has_cjk(text: str) -> bool:
 
 
 def _call_gemini(prompt: str, api_key: str) -> str:
-    model = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+    model = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite")
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
     payload = {
         "contents": [{"parts": [{"text": prompt}]}],
