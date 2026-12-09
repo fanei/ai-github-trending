@@ -11,19 +11,20 @@
 
 ## 最新一期
 
-- **最新日报**：[2026-12-08（14 个新晋 AI 项目 / 18 个异动 + 🎬 17 个视频新项目）](daily/2026-12-08.md)
+- **最新日报**：[2026-12-09（11 个新晋 AI 项目 / 18 个异动 + 🎬 7 个视频新项目）](daily/2026-12-09.md)
 - **最新周报**：[2026-W49（11/30 – 12/04：Agent Skills & MCP 爆发、Claude-BugHunter 五连冠 +5,794⭐、HN MiniMax-M4/Prelude 9B + 🎬 LTX-2.5/MiniMax-H3 与 Agent 视频剪辑专题）](weekly/2026-W49.md)
 
-### 2026-12-08 精选速览
+### 2026-12-09 精选速览
 
-- **GitHub 新晋项目**：[magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)、[tt-a1i/archify](https://github.com/tt-a1i/archify)、[jackwener/OpenCLI](https://github.com/jackwener/OpenCLI)、[langbot-app/LangBot](https://github.com/langbot-app/LangBot) 等共 **14 个** AI 开源项目首次进入日报收录
-- **星数异动与里程碑**：[stablyai/orca](https://github.com/stablyai/orca)（+3,192⭐）、[Niko1221/Strata](https://github.com/Niko1221/Strata)（+2,290⭐）、[VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)（+2,064⭐）
-- **HN 与论文动态**：[Cohere Transcribe 2: Open-Weight Speech Recognition](https://cohere.com/blog/transcribe-2)（268 pts）、[What AI math is like: a look into the sub-n-log-n multiplication algorithm](https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html)（241 pts）；HF Daily Papers 收录 **12 篇**附开源仓库论文
-- **🎬 AI 视频生成 & 剪辑赛道**：[Wan-AI/Wan2.2-TI2V-5B](https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B)、[Relic-Studios/DWD-UltraFrame](https://huggingface.co/Relic-Studios/DWD-UltraFrame)、[upscayl/upscayl](https://github.com/upscayl/upscayl)、[ffroliva/gflow-cli](https://github.com/ffroliva/gflow-cli) 等（HF 热门模型 12 个 / 视频新项目 17 个）
+- **GitHub 新晋项目**：[rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch)、[Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)、[ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis)、[sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) 等共 **11 个** AI 开源项目首次进入日报收录
+- **星数异动与里程碑**：[stablyai/orca](https://github.com/stablyai/orca)（+7,150⭐）、[VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)（+2,907⭐）、[mattpocock/skills](https://github.com/mattpocock/skills)（+1,831⭐）
+- **HN 与论文动态**：[Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)（1007 pts）、[On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end)（832 pts）；HF Daily Papers 收录 **12 篇**附开源仓库论文
+- **🎬 AI 视频生成 & 剪辑赛道**：[Relic-Studios/DWD-UltraFrame](https://huggingface.co/Relic-Studios/DWD-UltraFrame)、[Wan-AI/Wan2.2-TI2V-5B](https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B)、[liuzhao1225/YouDub-Desktop](https://github.com/liuzhao1225/YouDub-Desktop)、[JimLiu/baocut](https://github.com/JimLiu/baocut) 等（HF 热门模型 12 个 / 视频新项目 7 个）
 
 ## 历史归档
 
 ### 日报（Daily）
+- [2026-12-09](daily/2026-12-09.md) — 增量日报（11 个新晋 AI 项目 / 18 个异动 + 🎬 7 个视频新项目）
 - [2026-12-08](daily/2026-12-08.md) — 增量日报（14 个新晋 AI 项目 / 18 个异动 + 🎬 17 个视频新项目）
 - [2026-12-07](daily/2026-12-07.md) — 增量日报（10 个新晋 AI 项目 / markitdown 破 20 万星 / stablyai/orca +2,219⭐ / icm-architect +2,723⭐ + 🎬 视频赛道 18 个新项目）
 - [2026-12-06](daily/2026-12-06.md) — 增量日报（17 个新晋 AI 项目 / awesome-design-md +1,600⭐ / stablyai/orca +1,670⭐ / markitdown 距 20 万星仅差 58 星 + 🎬 视频赛道 15 个新项目）
