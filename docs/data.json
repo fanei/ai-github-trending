@@ -460,7 +460,7 @@
           "delta_label": "+1,026 今日 (总榜 #7)",
           "is_new": true,
           "source": "GitHub Trending",
-          "summary": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silic..."
+          "summary": "开源大模型推理引擎，可将模型分布到 GPU、内存和 SSD 上，使其能在日常 Mac 与 PC（含 Apple Silicon）上流畅运行。"
         },
         {
           "name": "tt-a1i/archify",
@@ -471,7 +471,7 @@
           "delta_label": "+712 今日 (总榜 #15)",
           "is_new": true,
           "source": "GitHub Trending",
-          "summary": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video an..."
+          "summary": "将任意想法、方案或代码库转化为交互式图表或单页解答，支持 10 种图表类型、架构诊断与故事视频等功能。"
         },
         {
           "name": "jackwener/OpenCLI",
@@ -482,7 +482,7 @@
           "delta_label": "+124 今日 (总榜 #12)",
           "is_new": true,
           "source": "GitHub Trending",
-          "summary": "Make Any Website into CLI & Use your logged-in browser by AI agent."
+          "summary": "将任意网站转化为命令行工具（CLI），让 AI 智能体直接操作你已登录的浏览器。"
         },
         {
           "name": "langbot-app/LangBot",
@@ -493,7 +493,7 @@
           "delta_label": "+338 今日 (Python #17)",
           "is_new": true,
           "source": "GitHub Trending Python",
-          "summary": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram /..."
+          "summary": "生产级多平台智能体（Agent）即时通讯机器人开发平台，支持 Agent、知识库编排与插件系统，适配 Discord / Slack / LINE / Telegram 等平台。"
         },
         {
           "name": "jaredpalmer/kev",
@@ -504,7 +504,7 @@
           "delta_label": "+184 今日 (Python #9)",
           "is_new": true,
           "source": "GitHub Trending Python",
-          "summary": "Jev-like family of decision models built on top of Qwen3.5/3.8 you can train and run on your own"
+          "summary": "基于 Qwen3.5/3.8 构建的类似 Jev 的决策模型家族，支持自主训练与本地运行。"
         },
         {
           "name": "upscayl/upscayl",
@@ -515,7 +515,7 @@
           "delta_label": "+145 今日 (TS #5)",
           "is_new": true,
           "source": "GitHub Trending TypeScript",
-          "summary": "🆙 Upscayl - #1 Free and Open Source AI Image Upscaler for Linux, MacOS and Windows."
+          "summary": "🆙 免费开源的跨平台 AI 图像无损放大工具，支持 Linux、macOS 与 Windows。"
         },
         {
           "name": "ruvnet/ruflo",
@@ -526,7 +526,7 @@
           "delta_label": "+135 今日 (TS #8)",
           "is_new": true,
           "source": "GitHub Trending TypeScript",
-          "summary": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI system..."
+          "summary": "🌊 原创智能体编排框架，支持部署多智能体协作集群、协调自主工作流并构建对话式 AI 系统。"
         },
         {
           "name": "ffroliva/gflow-cli",
@@ -537,7 +537,7 @@
           "delta_label": "+111 今日 (Python #11)",
           "is_new": true,
           "source": "GitHub Trending Python",
-          "summary": "MCP server and CLI for Google Flow: generate Veo 3.1 and Omni video and Nano Banana / Imagen images from Claude Code, Claude Desktop, Cur..."
+          "summary": "Google Flow 的 MCP 服务器与 CLI 工具：支持在 Claude Code、Claude Desktop、Cursor 中直接调用 Veo 3.1/Omni 生成视频及 Nano Banana/Imagen 生成图像。"
         },
         {
           "name": "microsoft/graphrag",
@@ -548,7 +548,7 @@
           "delta_label": "+84 今日 (Python #8)",
           "is_new": true,
           "source": "GitHub Trending Python",
-          "summary": "A modular graph-based Retrieval-Augmented Generation (RAG) system"
+          "summary": "微软开源的模块化图结构检索增强生成（GraphRAG）系统。"
         },
         {
           "name": "google-labs-code/design.md",
@@ -559,7 +559,7 @@
           "delta_label": "+60 今日 (TS #14)",
           "is_new": true,
           "source": "GitHub Trending TypeScript",
-          "summary": "A format specification for describing a visual identity to coding agents. DESIGN.md gives agents a persistent, structured understanding o..."
+          "summary": "面向编程智能体的视觉识别描述格式规范，通过 DESIGN.md 为智能体提供持久、结构化的设计系统认知。"
         },
         {
           "name": "yamadashy/repomix",
@@ -570,7 +570,7 @@
           "delta_label": "+55 今日 (TS #4)",
           "is_new": true,
           "source": "GitHub Trending TypeScript",
-          "summary": "📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your co..."
+          "summary": "📦 将整个代码仓库打包为单个 AI 友好型文件的强大工具，非常适合将代码库上下文直接喂给大模型。"
         },
         {
           "name": "koala73/worldmonitor",
@@ -581,7 +581,7 @@
           "delta_label": "+50 今日 (TS #6)",
           "is_new": true,
           "source": "GitHub Trending TypeScript",
-          "summary": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, market..."
+          "summary": "开源实时全球情报仪表盘、REST API 与 MCP 服务器，涵盖实时地缘政治、冲突动态、航运咽喉要道与市场数据。"
         },
         {
           "name": "homeassistant-ai/ha-mcp",
@@ -592,7 +592,7 @@
           "delta_label": "+35 今日 (Python #15)",
           "is_new": true,
           "source": "GitHub Trending Python",
-          "summary": "Configure and automate Home Assistant with Claude, ChatGPT, and other AI assistants."
+          "summary": "使用 Claude、ChatGPT 等 AI 助手配置并自动化管理 Home Assistant 智能家居。"
         },
         {
           "name": "turboderp-org/exllamav3",
@@ -603,7 +603,7 @@
           "delta_label": "+6 今日 (Python #12)",
           "is_new": true,
           "source": "GitHub Trending Python",
-          "summary": "An optimized quantization and inference library for running LLMs locally on modern consumer-class GPUs"
+          "summary": "专为现代消费级 GPU 本地运行大语言模型而优化的量化与推理加速库。"
         },
         {
           "name": "stablyai/orca",
@@ -614,7 +614,7 @@
           "delta_label": "+3,192 净增",
           "is_new": false,
           "source": "GitHub",
-          "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remot..."
+          "summary": "Orca 支持使用你自己的订阅（如 Claude Code、Grok、Agy、Codex）运行多智能体机器人编队，支持桌面端、移动端与远程访问。"
         },
         {
           "name": "Niko1221/Strata",
@@ -625,7 +625,7 @@
           "delta_label": "+2,290 净增",
           "is_new": false,
           "source": "GitHub Trending",
-          "summary": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvi..."
+          "summary": "让大型 AI 模型在任意消费级硬件上运行：支持 Windows / Linux / Mac 一键安装，兼容 Intel、AMD、NVIDIA 等全平台硬件。"
         },
         {
           "name": "VoltAgent/awesome-design-md",
@@ -636,7 +636,7 @@
           "delta_label": "+2,064 净增",
           "is_new": false,
           "source": "GitHub",
-          "summary": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a mat..."
+          "summary": "汇集主流品牌设计系统的 DESIGN.md 规范文件集合，放入项目即可让编程智能体生成风格一致的界面。"
         },
         {
           "name": "RinDig/icm-architect",
@@ -647,7 +647,7 @@
           "delta_label": "+1,589 净增",
           "is_new": false,
           "source": "GitHub Trending",
-          "summary": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an exist..."
+          "summary": "智能体技能工具：将任意流程、想法或问题设计为 ICM 工作区（以文件夹结构作为智能体架构），或重构现有项目结构。"
         },
         {
           "name": "thesysdev/openui",
@@ -658,7 +658,7 @@
           "delta_label": "+1,328 净增",
           "is_new": false,
           "source": "GitHub Trending",
-          "summary": "The Open Standard for Generative UI"
+          "summary": "生成式 UI（Generative UI）的开放标准。"
         },
         {
           "name": "mattpocock/skills",
@@ -669,7 +669,7 @@
           "delta_label": "+836 净增",
           "is_new": false,
           "source": "GitHub",
-          "summary": "Skills for Real Engineers. Straight from my .agents directory."
+          "summary": "面向实战工程师的 Agent Skills 技能集，直接精选自作者的 .agents 目录。"
         },
         {
           "name": "anomalyco/opencode",
@@ -680,7 +680,7 @@
           "delta_label": "+754 净增",
           "is_new": false,
           "source": "GitHub",
-          "summary": "The open source coding agent."
+          "summary": "开源终端编程智能体（Open Source Coding Agent）。"
         },
         {
           "name": "BitterSecurity/Decepticon",
@@ -691,7 +691,7 @@
           "delta_label": "+738 净增",
           "is_new": false,
           "source": "GitHub Trending",
-          "summary": "Autonomous Hacking Agent for Red Team"
+          "summary": "面向红队测试的自主渗透测试智能体。"
         },
         {
           "name": "github/spec-kit",
@@ -702,7 +702,7 @@
           "delta_label": "+704 净增",
           "is_new": false,
           "source": "GitHub",
-          "summary": "💫 Toolkit to help you get started with SDD or any other process!"
+          "summary": "💫 GitHub 官方推出的规范驱动开发（SDD）入门工具包。"
         },
         {
           "name": "nextlevelbuilder/ui-ux-pro-max-skill",
@@ -713,7 +713,7 @@
           "delta_label": "+666 净增",
           "is_new": false,
           "source": "GitHub",
-          "summary": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms."
+          "summary": "提供跨平台专业 UI/UX 设计智能的 AI 技能工具。"
         },
         {
           "name": "ayghri/i-have-adhd",
@@ -724,7 +724,7 @@
           "delta_label": "+634 净增",
           "is_new": false,
           "source": "GitHub Trending",
-          "summary": "A skill to stop your coding agent from burying the answer. ADHD-friendly output."
+          "summary": "让编程智能体不再把重点埋在长篇输出里的技能插件，提供 ADHD 友好的精简输出。"
         },
         {
           "name": "jesdga95/basalt",
@@ -735,7 +735,7 @@
           "delta_label": "+619 净增",
           "is_new": false,
           "source": "GitHub Trending",
-          "summary": "Local inference engine optimized for NVIDIA Blackwell"
+          "summary": "专为 NVIDIA Blackwell 架构优化的本地大模型推理引擎。"
         },
         {
           "name": "earendil-works/pi",
@@ -746,7 +746,7 @@
           "delta_label": "+614 净增",
           "is_new": false,
           "source": "GitHub",
-          "summary": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI"
+          "summary": "AI 智能体开发工具包：提供统一 LLM API、智能体循环、TUI 终端界面与编程智能体 CLI。"
         },
         {
           "name": "obra/superpowers",
@@ -757,7 +757,7 @@
           "delta_label": "+557 净增",
           "is_new": false,
           "source": "GitHub",
-          "summary": "An agentic skills framework & software development methodology that works."
+          "summary": "一套实用高效的智能体技能框架与 AI 辅助软件开发方法论。"
         },
         {
           "name": "mvanhorn/last30days-skill",
@@ -768,7 +768,7 @@
           "delta_label": "+502 净增",
           "is_new": false,
           "source": "GitHub",
-          "summary": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sou..."
+          "summary": "AI 智能体社交搜索引擎技能，支持跨 Reddit、X、YouTube、TikTok、HN、Polymarket 等 15+ 信源调研任意主题的近 30 天动态。"
         },
         {
           "name": "Infisical/infisical",
@@ -779,7 +779,7 @@
           "delta_label": "+501 净增",
           "is_new": false,
           "source": "GitHub Trending",
-          "summary": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents."
+          "summary": "开源密钥、证书、访问权限与 AI 智能体安全管理平台。"
         },
         {
           "name": "datawhalechina/hello-agents",
@@ -801,7 +801,7 @@
           "delta_label": "+466 净增",
           "is_new": false,
           "source": "GitHub Trending",
-          "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
+          "summary": "本地运行与微调大语言模型及扩散模型的图形化工具，支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。"
         },
         {
           "name": "Cohere Transcribe 2: Open-Weight Speech Recognition",
@@ -812,7 +812,7 @@
           "delta_label": "268 pts · 94 cmt",
           "is_new": true,
           "source": "Hacker News",
-          "summary": "Cohere Transcribe 2: Open-Weight Speech Recognition"
+          "summary": "Cohere 发布开源权重语音识别模型 Transcribe 2，引发社区对开放权重语音模型性能与落地应用的讨论。"
         },
         {
           "name": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
@@ -823,7 +823,7 @@
           "delta_label": "241 pts · 97 cmt",
           "is_new": true,
           "source": "Hacker News",
-          "summary": "What AI math is like: a look into the sub-n-log-n multiplication algorithm"
+          "summary": "Vitalik Buterin 撰文探讨 AI 时代数学研究的面貌，深入解析亚 n log n 乘法算法背后的思路。"
         },
         {
           "name": "Ask HN: Is AI \"Skill\" Irrelevant?",
@@ -834,7 +834,7 @@
           "delta_label": "196 pts · 190 cmt",
           "is_new": true,
           "source": "Hacker News",
-          "summary": "Ask HN: Is AI \"Skill\" Irrelevant?"
+          "summary": "HN 社区热议：随着模型与工具演进，所谓的 AI“Skill”是否已不再重要？"
         },
         {
           "name": "The Flattening of Culture Enters the A.I. Era",
@@ -845,7 +845,7 @@
           "delta_label": "155 pts · 126 cmt",
           "is_new": true,
           "source": "Hacker News",
-          "summary": "The Flattening of Culture Enters the A.I. Era"
+          "summary": "《纽约客》长文探讨“文化扁平化”在 AI 时代的演进，引发关于 AI 同质化与人类创造力的讨论。"
         },
         {
           "name": "shengshu-ai/Vidu-S3",
@@ -856,7 +856,7 @@
           "delta_label": "👍 51 · 270⭐",
           "is_new": true,
           "source": "HF Daily Papers",
-          "summary": "Vidu S3 is a family of real-time 1080p video models for character interaction, video editing, and code-driven gaming, built on mixture-of..."
+          "summary": "实时 1080p 视频生成模型家族，基于混合架构支持角色交互、视频编辑与代码驱动游戏场景。"
         },
         {
           "name": "cvg/stereovit",
@@ -867,7 +867,7 @@
           "delta_label": "👍 4 · 70⭐",
           "is_new": true,
           "source": "HF Daily Papers",
-          "summary": "StereoViT is a stereo vision transformer that predicts disparity in a single feed-forward pass and provides transferable stereo features,..."
+          "summary": "用于稳健机器人操控的立体视觉 Transformer，可在单次前向传播中预测视差并提供可迁移的立体视觉特征。"
         },
         {
           "name": "SalesforceAIResearch/BLIP-3D",
@@ -878,7 +878,7 @@
           "delta_label": "👍 16 · 46⭐",
           "is_new": true,
           "source": "HF Daily Papers",
-          "summary": "BLIP-3D unifies text-to-3D, image-to-3D, and multi-view-to-3D generation by conditioning a shared native 3D generator on vision-language..."
+          "summary": "全开源的统一 3D 生成方案与数据集，通过视觉语言条件控制共享原生 3D 生成器，统一文生 3D、图生 3D 与多视图生 3D。"
         },
         {
           "name": "AresCheah/UniGaussianGPT",
@@ -889,7 +889,7 @@
           "delta_label": "👍 4 · 16⭐",
           "is_new": true,
           "source": "HF Daily Papers",
-          "summary": "Recent 3D generative models mostly refine whole scenes through diffusion. Autoregressive models offer a complementary paradigm that build..."
+          "summary": "提出统一的自回归 3D 高斯场景理解与生成范式，弥补现有扩散模型逐场景整体优化的局限，支持可组合 3D 场景构建。"
         },
         {
           "name": "Zhroyn/coresplat",
@@ -900,7 +900,7 @@
           "delta_label": "👍 9 · 8⭐",
           "is_new": true,
           "source": "HF Daily Papers",
-          "summary": "CoReSplat is a coverage-aware scaffold refinement framework that improves query-based feed-forward 3D Gaussian reconstruction by sampling..."
+          "summary": "覆盖感知脚手架精炼框架，通过采样优化基于查询的前馈 3D 高斯泼溅重建质量。"
         },
         {
           "name": "tiangexiang/vgi_code",
@@ -911,7 +911,7 @@
           "delta_label": "👍 2 · 6⭐",
           "is_new": true,
           "source": "HF Daily Papers",
-          "summary": "Modern image generators are trained to follow text instructions, yet text alone struggles on vision tasks that demand exact pixel layouts..."
+          "summary": "探索预训练图像生成器在通用视觉任务中的潜力，解决纯文本指令难以精确控制像素级布局的问题。"
         },
         {
           "name": "Wan-AI/Wan2.2-TI2V-5B",
@@ -1021,7 +1021,7 @@
           "delta_label": "净增 +466",
           "is_new": false,
           "source": "GitHub Trending",
-          "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
+          "summary": "本地运行与微调大语言模型及扩散模型的图形化工具，支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。"
         },
         {
           "name": "harry0703/MoneyPrinterTurbo",
@@ -1032,7 +1032,7 @@
           "delta_label": "净增 +797",
           "is_new": false,
           "source": "GitHub",
-          "summary": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow."
+          "summary": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。"
         },
         {
           "name": "heygen-com/hyperframes",
@@ -1043,7 +1043,7 @@
           "delta_label": "净增 +436",
           "is_new": false,
           "source": "GitHub",
-          "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write..."
+          "summary": "开源 AI 视频编辑器：支持在 Claude Code、Codex 或免费 Studio 应用中剪辑自有素材，或创建与重制任意视频。"
         },
         {
           "name": "hypit-ai/hypit",
@@ -1054,7 +1054,7 @@
           "delta_label": "净增 +132",
           "is_new": false,
           "source": "GitHub",
-          "summary": "Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in o..."
+          "summary": "用 AI 智能体一键复刻爆款视频，涵盖换脸、改台词、替换 B-roll 素材及批量生成上百个变体的完整工作流。"
         },
         {
           "name": "JuneYaooo/rea-video",
@@ -1065,7 +1065,7 @@
           "delta_label": "净增 +268",
           "is_new": false,
           "source": "GitHub",
-          "summary": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向..."
+          "summary": "逐镜头逆向拆解任意实拍、AI 生成或代码渲染的视频并还原制作方法，以开放 VIDEO.md 格式输出拆解报告。"
         },
         {
           "name": "openfilm/openfilm",
@@ -1076,7 +1076,7 @@
           "delta_label": "净增 +65",
           "is_new": false,
           "source": "GitHub",
-          "summary": "The open source AI video agent: turns any coding agent into a video agent, with editors to change anything it makes."
+          "summary": "开源 AI 视频智能体：将任意编程智能体转化为视频创作智能体，并配备编辑器支持随时修改生成内容。"
         },
         {
           "name": "upscayl/upscayl",
@@ -1087,7 +1087,7 @@
           "delta_label": "新晋视频项目",
           "is_new": true,
           "source": "GitHub Trending TypeScript",
-          "summary": "🆙 Upscayl - #1 Free and Open Source AI Image Upscaler for Linux, MacOS and Windows."
+          "summary": "🆙 免费开源的跨平台 AI 图像无损放大工具，支持 Linux、macOS 与 Windows。"
         },
         {
           "name": "ffroliva/gflow-cli",
@@ -1098,7 +1098,7 @@
           "delta_label": "新晋视频项目",
           "is_new": true,
           "source": "GitHub Trending Python",
-          "summary": "MCP server and CLI for Google Flow: generate Veo 3.1 and Omni video and Nano Banana / Imagen images from Claude Code, Claude Desktop, Cur..."
+          "summary": "Google Flow 的 MCP 服务器与 CLI 工具：支持在 Claude Code、Claude Desktop、Cursor 中直接调用 Veo 3.1/Omni 生成视频及 Nano Banana/Imagen 生成图像。"
         },
         {
           "name": "invoke-ai/InvokeAI",
@@ -1109,7 +1109,7 @@
           "delta_label": "新晋视频项目",
           "is_new": true,
           "source": "GitHub Search",
-          "summary": "Invoke is a leading creative engine that uses image and video generation models to empower professionals, artists, and enthusiasts to gen..."
+          "summary": "领先的开源 AI 创意引擎，基于图像与视频生成模型为专业创作者与艺术家提供完整创作工作流。"
         },
         {
           "name": "wiltodelta/remove-ai-watermarks",
@@ -1120,7 +1120,7 @@
           "delta_label": "新晋视频项目",
           "is_new": true,
           "source": "GitHub Search",
-          "summary": "Remove visible and invisible AI watermarks from images and video, clean supported audio watermarks, and strip AI provenance metadata. Pyt..."
+          "summary": "支持移除图像与视频中的显性及隐性 AI 水印、清理音频水印并剥离 AI 溯源元数据。"
         },
         {
           "name": "snapotter-hq/SnapOtter",
@@ -1131,7 +1131,7 @@
           "delta_label": "新晋视频项目",
           "is_new": true,
           "source": "GitHub Search",
-          "summary": "Free, open-source file toolkit for PDFs, images, video and audio. Compress, convert, OCR, remove backgrounds and transcribe on your own s..."
+          "summary": "免费开源的自托管全能文件工具箱，支持 PDF、图像、视频与音频的压缩、格式转换、OCR、去背景与语音转录。"
         },
         {
           "name": "ZeroLu/awesome-seedance",
@@ -1142,7 +1142,7 @@
           "delta_label": "新晋视频项目",
           "is_new": true,
           "source": "GitHub Search",
-          "summary": "The ultimate collection of high-fidelity Seedance 2.0 prompts and Seedance AI resources. Discover Seedance 2.0 how to use for cinematic f..."
+          "summary": "高质量 Seedance 2.0 提示词与 Seedance AI 资源精选合集，助力电影级视频创作。"
         },
         {
           "name": "gufo-org/gufo",
@@ -1153,7 +1153,7 @@
           "delta_label": "新晋视频项目",
           "is_new": true,
           "source": "GitHub Search",
-          "summary": "The open-source AI engine for AMD Strix Halo. Text, embeddings, speech, image and video models in one binary, with OpenAI-compatible APIs..."
+          "summary": "面向 AMD Strix Halo 的开源 AI 引擎，单二进制文件集成文本、向量、语音、图像与视频模型，提供 OpenAI 兼容 API。"
         },
         {
           "name": "tetherto/qvac",
@@ -1164,7 +1164,7 @@
           "delta_label": "新晋视频项目",
           "is_new": true,
           "source": "GitHub Search",
-          "summary": "Open-source local AI SDK - run AI on-device with no cloud, no API keys. Supports GGUF, RAG, image, music, and video generation, speech-to..."
+          "summary": "开源本地端侧 AI SDK，无需云端与 API 密钥即可运行 GGUF、RAG 及图像、音乐、视频生成与语音转文字。"
         }
       ]
     },
