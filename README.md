@@ -11,19 +11,20 @@
 
 ## 最新一期
 
-- **最新日报**：[2026-12-11（16 个新晋 AI 项目 / 18 个异动 + 🎬 5 个视频新项目）](daily/2026-12-11.md)
+- **最新日报**：[2026-12-12（12 个新晋 AI 项目 / 18 个异动 + 🎬 5 个视频新项目）](daily/2026-12-12.md)
 - **最新周报**：[2026-W49（11/30 – 12/04：Agent Skills & MCP 爆发、Claude-BugHunter 五连冠 +5,794⭐、HN MiniMax-M4/Prelude 9B + 🎬 LTX-2.5/MiniMax-H3 与 Agent 视频剪辑专题）](weekly/2026-W49.md)
 
-### 2026-12-11 精选速览
+### 2026-12-12 精选速览
 
-- **GitHub 新晋项目**：[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)、[MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code)、[forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills)、[pingdotgg/t3code](https://github.com/pingdotgg/t3code) 等共 **16 个** AI 开源项目首次进入日报收录
-- **星数异动与里程碑**：[VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)（+3,883⭐）、[stablyai/orca](https://github.com/stablyai/orca)（+3,276⭐）、[mattpocock/skills](https://github.com/mattpocock/skills)（+3,161⭐）
-- **HN 与论文动态**：[Qwen-SVG](https://github.com/QwenLM/Qwen-SVG)（660 pts）、[Gemini Transcribe 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)（421 pts）；HF Daily Papers 收录 **12 篇**附开源仓库论文
-- **🎬 AI 视频生成 & 剪辑赛道**：[Relic-Studios/DWD-UltraFrame](https://huggingface.co/Relic-Studios/DWD-UltraFrame)、[Efficient-Large-Model/SANA-Video_2.5](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5)、[MartinDelophy/ai-video-editor](https://github.com/MartinDelophy/ai-video-editor)、[DataTalksClub/production-ai-agents-for-media-generation](https://github.com/DataTalksClub/production-ai-agents-for-media-generation) 等（HF 热门模型 12 个 / 视频新项目 5 个）
+- **GitHub 新晋项目**：[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)、[cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)、[KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills)、[weave-os/router](https://github.com/weave-os/router) 等共 **12 个** AI 开源项目首次进入日报收录
+- **星数异动与里程碑**：[VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)（+4,195⭐）、[mattpocock/skills](https://github.com/mattpocock/skills)（+3,569⭐）、[nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)（+2,524⭐）
+- **HN 与论文动态**：[Dario Amodei wants to destroy open LLMs through the TRACE Act?](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants)（1253 pts）、[US govt and frontier AI labs plotting to kill off open-weight AI models?](https://twitter.com/franzbruckhoff/status/2130839147124519241)（861 pts）；HF Daily Papers 收录 **12 篇**附开源仓库论文
+- **🎬 AI 视频生成 & 剪辑赛道**：[Relic-Studios/DWD-UltraFrame](https://huggingface.co/Relic-Studios/DWD-UltraFrame)、[Efficient-Large-Model/SANA-Video_2.5](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5)、[Anil-matcha/awesome-seedance-2.5-api-prompts](https://github.com/Anil-matcha/awesome-seedance-2.5-api-prompts)、[workingprototype/Fuobe](https://github.com/workingprototype/Fuobe) 等（HF 热门模型 12 个 / 视频新项目 5 个）
 
 ## 历史归档
 
 ### 日报（Daily）
+- [2026-12-12](daily/2026-12-12.md) — 增量日报（12 个新晋 AI 项目 / 18 个异动 + 🎬 5 个视频新项目）
 - [2026-12-11](daily/2026-12-11.md) — 增量日报（16 个新晋 AI 项目 / 18 个异动 + 🎬 5 个视频新项目）
 - [2026-12-10](daily/2026-12-10.md) — 增量日报（15 个新晋 AI 项目 / 18 个异动 + 🎬 6 个视频新项目）
 - [2026-12-09](daily/2026-12-09.md) — 增量日报（0 个新晋 AI 项目 / 18 个异动 + 🎬 0 个视频新项目）
