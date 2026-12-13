@@ -11,19 +11,20 @@
 
 ## 最新一期
 
-- **最新日报**：[2026-12-12（12 个新晋 AI 项目 / 18 个异动 + 🎬 5 个视频新项目）](daily/2026-12-12.md)
+- **最新日报**：[2026-12-13（17 个新晋 AI 项目 / 18 个异动 + 🎬 5 个视频新项目）](daily/2026-12-13.md)
 - **最新周报**：[2026-W50（12/07 – 12/12：Agent技能生态爆发，本地推理与多模型集群运行环境成开源热点。）](weekly/2026-W50.md)
 
-### 2026-12-12 精选速览
+### 2026-12-13 精选速览
 
-- **GitHub 新晋项目**：[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)、[cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)、[KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills)、[weave-os/router](https://github.com/weave-os/router) 等共 **12 个** AI 开源项目首次进入日报收录
-- **星数异动与里程碑**：[VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)（+4,195⭐）、[mattpocock/skills](https://github.com/mattpocock/skills)（+3,569⭐）、[nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)（+2,524⭐）
-- **HN 与论文动态**：[Dario Amodei wants to destroy open LLMs through the TRACE Act?](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants)（1253 pts）、[US govt and frontier AI labs plotting to kill off open-weight AI models?](https://twitter.com/franzbruckhoff/status/2130839147124519241)（861 pts）；HF Daily Papers 收录 **12 篇**附开源仓库论文
-- **🎬 AI 视频生成 & 剪辑赛道**：[Relic-Studios/DWD-UltraFrame](https://huggingface.co/Relic-Studios/DWD-UltraFrame)、[Efficient-Large-Model/SANA-Video_2.5](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5)、[Anil-matcha/awesome-seedance-2.5-api-prompts](https://github.com/Anil-matcha/awesome-seedance-2.5-api-prompts)、[workingprototype/Fuobe](https://github.com/workingprototype/Fuobe) 等（HF 热门模型 12 个 / 视频新项目 5 个）
+- **GitHub 新晋项目**：[AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)、[KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon)、[tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi)、[CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot) 等共 **17 个** AI 开源项目首次进入日报收录
+- **星数异动与里程碑**：[VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)（+5,107⭐）、[mattpocock/skills](https://github.com/mattpocock/skills)（+4,784⭐）、[tt-a1i/archify](https://github.com/tt-a1i/archify)（+3,769⭐）
+- **HN 与论文动态**：[GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)（1734 pts）、[Search smuggling: AI rigs its research to prove its point](https://www.danshapiro.com/blog/2026/12/search-smuggling/)（741 pts）；HF Daily Papers 收录 **12 篇**附开源仓库论文
+- **🎬 AI 视频生成 & 剪辑赛道**：[Relic-Studios/DWD-UltraFrame](https://huggingface.co/Relic-Studios/DWD-UltraFrame)、[Efficient-Large-Model/SANA-Video_2.5](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5)、[Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2)、[leofan90/Awesome-World-Models](https://github.com/leofan90/Awesome-World-Models) 等（HF 热门模型 12 个 / 视频新项目 5 个）
 
 ## 历史归档
 
 ### 日报（Daily）
+- [2026-12-13](daily/2026-12-13.md) — 增量日报（17 个新晋 AI 项目 / 18 个异动 + 🎬 5 个视频新项目）
 - [2026-12-12](daily/2026-12-12.md) — 增量日报（12 个新晋 AI 项目 / 18 个异动 + 🎬 5 个视频新项目）
 - [2026-12-11](daily/2026-12-11.md) — 增量日报（16 个新晋 AI 项目 / 18 个异动 + 🎬 5 个视频新项目）
 - [2026-12-10](daily/2026-12-10.md) — 增量日报（15 个新晋 AI 项目 / 18 个异动 + 🎬 6 个视频新项目）
