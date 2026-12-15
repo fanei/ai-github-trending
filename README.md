@@ -11,19 +11,20 @@
 
 ## 最新一期
 
-- **最新日报**：[2026-12-14（12 个新晋 AI 项目 / 18 个异动 + 🎬 1 个视频新项目）](daily/2026-12-14.md)
+- **最新日报**：[2026-12-16（4 个新晋 AI 项目 / 18 个异动 + 🎬 4 个视频新项目）](daily/2026-12-16.md)
 - **最新周报**：[2026-W50（12/07 – 12/12：Agent技能生态爆发，本地推理与多模型集群运行环境成开源热点。）](weekly/2026-W50.md)
 
-### 2026-12-14 精选速览
+### 2026-12-16 精选速览
 
-- **GitHub 新晋项目**：[openai/openai-cookbook](https://github.com/openai/openai-cookbook)、[paperclipai/paperclip](https://github.com/paperclipai/paperclip)、[arjun988/blender-skills](https://github.com/arjun988/blender-skills)、[k2-fsa/OmniVoice](https://github.com/k2-fsa/OmniVoice) 等共 **12 个** AI 开源项目首次进入日报收录
-- **星数异动与里程碑**：[stablyai/orca](https://github.com/stablyai/orca)（+7,007⭐）、[mattpocock/skills](https://github.com/mattpocock/skills)（+5,652⭐）、[tt-a1i/archify](https://github.com/tt-a1i/archify)（+4,514⭐）
-- **HN 与论文动态**：[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)（790 pts）、[AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors](https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/)（677 pts）；HF Daily Papers 收录 **12 篇**附开源仓库论文
-- **🎬 AI 视频生成 & 剪辑赛道**：[Relic-Studios/DWD-UltraFrame](https://huggingface.co/Relic-Studios/DWD-UltraFrame)、[Efficient-Large-Model/SANA-Video_2.5](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5)、[Jakeschincariol/youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill) 等（HF 热门模型 12 个 / 视频新项目 1 个）
+- **GitHub 新晋项目**：[openai/plugins](https://github.com/openai/plugins)、[beenuar/AiSOC](https://github.com/beenuar/AiSOC)、[anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official)、[oraios/serena](https://github.com/oraios/serena) 等共 **4 个** AI 开源项目首次进入日报收录
+- **星数异动与里程碑**：[stablyai/orca](https://github.com/stablyai/orca)（+10,460⭐）、[mattpocock/skills](https://github.com/mattpocock/skills)（+6,800⭐）、[pingdotgg/t3code](https://github.com/pingdotgg/t3code)（+4,998⭐）
+- **HN 与论文动态**：[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)（2309 pts）、[Skydive](https://openai.com/index/meet-skydive/)（1649 pts）；HF Daily Papers 收录 **12 篇**附开源仓库论文
+- **🎬 AI 视频生成 & 剪辑赛道**：[Relic-Studios/DWD-UltraFrame](https://huggingface.co/Relic-Studios/DWD-UltraFrame)、[Wan-AI/Wan2.2-TI2V-5B](https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B)、[Scottcjn/bottube](https://github.com/Scottcjn/bottube)、[chenwr727/ShortDeck](https://github.com/chenwr727/ShortDeck) 等（HF 热门模型 12 个 / 视频新项目 4 个）
 
 ## 历史归档
 
 ### 日报（Daily）
+- [2026-12-16](daily/2026-12-16.md) — 增量日报（4 个新晋 AI 项目 / 18 个异动 + 🎬 4 个视频新项目）
 - [2026-12-14](daily/2026-12-14.md) — 增量日报（12 个新晋 AI 项目 / 18 个异动 + 🎬 1 个视频新项目）
 - [2026-12-13](daily/2026-12-13.md) — 增量日报（17 个新晋 AI 项目 / 18 个异动 + 🎬 5 个视频新项目）
 - [2026-12-12](daily/2026-12-12.md) — 增量日报（12 个新晋 AI 项目 / 18 个异动 + 🎬 5 个视频新项目）
