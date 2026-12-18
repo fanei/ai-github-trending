@@ -11,19 +11,20 @@
 
 ## 最新一期
 
-- **最新日报**：[2026-12-17（6 个新晋 AI 项目 / 18 个异动 + 🎬 3 个视频新项目）](daily/2026-12-17.md)
+- **最新日报**：[2026-12-18（10 个新晋 AI 项目 / 18 个异动 + 🎬 4 个视频新项目）](daily/2026-12-18.md)
 - **最新周报**：[2026-W50（12/07 – 12/12：Agent技能生态爆发，本地推理与多模型集群运行环境成开源热点。）](weekly/2026-W50.md)
 
-### 2026-12-17 精选速览
+### 2026-12-18 精选速览
 
-- **GitHub 新晋项目**：[shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)、[Zaneris/passenger](https://github.com/Zaneris/passenger)、[jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course)、[anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) 等共 **6 个** AI 开源项目首次进入日报收录
-- **星数异动与里程碑**：[stablyai/orca](https://github.com/stablyai/orca)（+14,671⭐）、[pingdotgg/t3code](https://github.com/pingdotgg/t3code)（+6,501⭐）、[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)（+3,535⭐）
-- **HN 与论文动态**：[I don't want your goddamn Claude output](https://news.ycombinator.com/item?id=50927814)（1430 pts）、[openpilot 1.0](https://blog.comma.ai/openpilot1.0/)（1108 pts）；HF Daily Papers 收录 **12 篇**附开源仓库论文
-- **🎬 AI 视频生成 & 剪辑赛道**：[Relic-Studios/DWD-UltraFrame](https://huggingface.co/Relic-Studios/DWD-UltraFrame)、[Wan-AI/Wan2.2-TI2V-5B](https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B)、[museaigen/awesome-muse-prompts](https://github.com/museaigen/awesome-muse-prompts)、[gnawbit/tabretake](https://github.com/gnawbit/tabretake) 等（HF 热门模型 12 个 / 视频新项目 3 个）
+- **GitHub 新晋项目**：[google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)、[Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)、[yikart/AiToEarn](https://github.com/yikart/AiToEarn)、[truefoundry/trueforge](https://github.com/truefoundry/trueforge) 等共 **10 个** AI 开源项目首次进入日报收录
+- **星数异动与里程碑**：[stablyai/orca](https://github.com/stablyai/orca)（+17,479⭐）、[pingdotgg/t3code](https://github.com/pingdotgg/t3code)（+7,496⭐）、[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)（+4,197⭐）
+- **HN 与论文动态**：[Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/)（1193 pts）、[Goodbye Electron: Native desktop and web on Rune](https://opencode.ai/changelog/v2.6.0)（889 pts）；HF Daily Papers 收录 **12 篇**附开源仓库论文
+- **🎬 AI 视频生成 & 剪辑赛道**：[Wan-AI/Wan2.2-TI2V-5B](https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B)、[Relic-Studios/DWD-UltraFrame](https://huggingface.co/Relic-Studios/DWD-UltraFrame)、[Wan-Video/Wan2.1](https://github.com/Wan-Video/Wan2.1)、[YILS-LIN/short-video-factory](https://github.com/YILS-LIN/short-video-factory) 等（HF 热门模型 12 个 / 视频新项目 4 个）
 
 ## 历史归档
 
 ### 日报（Daily）
+- [2026-12-18](daily/2026-12-18.md) — 增量日报（10 个新晋 AI 项目 / 18 个异动 + 🎬 4 个视频新项目）
 - [2026-12-17](daily/2026-12-17.md) — 增量日报（6 个新晋 AI 项目 / 18 个异动 + 🎬 3 个视频新项目）
 - [2026-12-16](daily/2026-12-16.md) — 增量日报（4 个新晋 AI 项目 / 18 个异动 + 🎬 4 个视频新项目）
 - [2026-12-14](daily/2026-12-14.md) — 增量日报（12 个新晋 AI 项目 / 18 个异动 + 🎬 1 个视频新项目）
