@@ -11,19 +11,20 @@
 
 ## 最新一期
 
-- **最新日报**：[2026-12-18（10 个新晋 AI 项目 / 18 个异动 + 🎬 4 个视频新项目）](daily/2026-12-18.md)
+- **最新日报**：[2026-12-19（11 个新晋 AI 项目 / 18 个异动 + 🎬 2 个视频新项目）](daily/2026-12-19.md)
 - **最新周报**：[2026-W51（12/14 – 12/18：常青领跑 orca, skills · 周榜高增长 14 项 · 🎬 视频生成与剪辑专题）](weekly/2026-W51.md)
 
-### 2026-12-18 精选速览
+### 2026-12-19 精选速览
 
-- **GitHub 新晋项目**：[google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)、[Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)、[yikart/AiToEarn](https://github.com/yikart/AiToEarn)、[truefoundry/trueforge](https://github.com/truefoundry/trueforge) 等共 **10 个** AI 开源项目首次进入日报收录
-- **星数异动与里程碑**：[stablyai/orca](https://github.com/stablyai/orca)（+17,479⭐）、[pingdotgg/t3code](https://github.com/pingdotgg/t3code)（+7,496⭐）、[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)（+4,197⭐）
-- **HN 与论文动态**：[Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/)（1193 pts）、[Goodbye Electron: Native desktop and web on Rune](https://opencode.ai/changelog/v2.6.0)（889 pts）；HF Daily Papers 收录 **12 篇**附开源仓库论文
-- **🎬 AI 视频生成 & 剪辑赛道**：[Wan-AI/Wan2.2-TI2V-5B](https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B)、[Relic-Studios/DWD-UltraFrame](https://huggingface.co/Relic-Studios/DWD-UltraFrame)、[Wan-Video/Wan2.1](https://github.com/Wan-Video/Wan2.1)、[YILS-LIN/short-video-factory](https://github.com/YILS-LIN/short-video-factory) 等（HF 热门模型 12 个 / 视频新项目 4 个）
+- **GitHub 新晋项目**：[unitycatalog/unitycatalog](https://github.com/unitycatalog/unitycatalog)、[NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo)、[fastrepl/anarlog](https://github.com/fastrepl/anarlog)、[0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) 等共 **11 个** AI 开源项目首次进入日报收录
+- **星数异动与里程碑**：[stablyai/orca](https://github.com/stablyai/orca)（+19,686⭐）、[pingdotgg/t3code](https://github.com/pingdotgg/t3code)（+8,364⭐）、[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)（+4,779⭐）
+- **HN 与论文动态**：[Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/)（1649 pts）、[Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)（655 pts）；HF Daily Papers 收录 **12 篇**附开源仓库论文
+- **🎬 AI 视频生成 & 剪辑赛道**：[Wan-AI/Wan2.2-TI2V-5B](https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B)、[Relic-Studios/DWD-UltraFrame](https://huggingface.co/Relic-Studios/DWD-UltraFrame)、[zenstory-ai/video-recap-skills](https://github.com/zenstory-ai/video-recap-skills)、[Aashish-po/clip-grid](https://github.com/Aashish-po/clip-grid) 等（HF 热门模型 12 个 / 视频新项目 2 个）
 
 ## 历史归档
 
 ### 日报（Daily）
+- [2026-12-19](daily/2026-12-19.md) — 增量日报（11 个新晋 AI 项目 / 18 个异动 + 🎬 2 个视频新项目）
 - [2026-12-18](daily/2026-12-18.md) — 增量日报（10 个新晋 AI 项目 / 18 个异动 + 🎬 4 个视频新项目）
 - [2026-12-17](daily/2026-12-17.md) — 增量日报（6 个新晋 AI 项目 / 18 个异动 + 🎬 3 个视频新项目）
 - [2026-12-16](daily/2026-12-16.md) — 增量日报（4 个新晋 AI 项目 / 18 个异动 + 🎬 4 个视频新项目）
