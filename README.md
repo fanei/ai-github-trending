@@ -11,19 +11,20 @@
 
 ## 最新一期
 
-- **最新日报**：[2026-12-20（11 个新晋 AI 项目 / 18 个异动 + 🎬 2 个视频新项目）](daily/2026-12-20.md)
+- **最新日报**：[2026-12-21（9 个新晋 AI 项目 / 18 个异动 + 🎬 4 个视频新项目）](daily/2026-12-21.md)
 - **最新周报**：[2026-W51（12/14 – 12/18：常青领跑 orca, skills · 周榜高增长 14 项 · 🎬 视频生成与剪辑专题）](weekly/2026-W51.md)
 
-### 2026-12-20 精选速览
+### 2026-12-21 精选速览
 
-- **GitHub 新晋项目**：[google/GNM](https://github.com/google/GNM)、[antirez/ds4](https://github.com/antirez/ds4)、[HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core)、[ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) 等共 **11 个** AI 开源项目首次进入日报收录
-- **星数异动与里程碑**：[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)（+5,395⭐）、[hindsightai/hindsight](https://github.com/hindsightai/hindsight)（+2,783⭐）、[p-e-w/heretic](https://github.com/p-e-w/heretic)（+2,766⭐）
-- **HN 与论文动态**：[Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497)（2251 pts）、[MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc)（1805 pts）；HF Daily Papers 收录 **12 篇**附开源仓库论文
-- **🎬 AI 视频生成 & 剪辑赛道**：[Wan-AI/Wan2.2-TI2V-5B](https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B)、[Relic-Studios/DWD-UltraFrame](https://huggingface.co/Relic-Studios/DWD-UltraFrame)、[Likely7/Veyra-NRVideo](https://github.com/Likely7/Veyra-NRVideo)、[AceDataCloud/Nexior](https://github.com/AceDataCloud/Nexior) 等（HF 热门模型 12 个 / 视频新项目 2 个）
+- **GitHub 新晋项目**：[SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red)、[1jehuang/jcode](https://github.com/1jehuang/jcode)、[kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)、[thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) 等共 **9 个** AI 开源项目首次进入日报收录
+- **星数异动与里程碑**：[stablyai/orca](https://github.com/stablyai/orca)（+5,168⭐）、[debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)（+3,539⭐）、[tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi)（+2,128⭐）
+- **HN 与论文动态**：[Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic)（1521 pts）、[Goodbye, Anthropic](https://verne.sh/goodbye-anthropic/)（1140 pts）；HF Daily Papers 收录 **12 篇**附开源仓库论文
+- **🎬 AI 视频生成 & 剪辑赛道**：[Wan-AI/Wan2.2-TI2V-5B](https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B)、[Lightricks/LTX-2.5-Diffusers](https://huggingface.co/Lightricks/LTX-2.5-Diffusers)、[UnderleveledBuilder/awesome-short-drama-skills](https://github.com/UnderleveledBuilder/awesome-short-drama-skills)、[Aseiel/VideoHighlighter](https://github.com/Aseiel/VideoHighlighter) 等（HF 热门模型 12 个 / 视频新项目 4 个）
 
 ## 历史归档
 
 ### 日报（Daily）
+- [2026-12-21](daily/2026-12-21.md) — 增量日报（9 个新晋 AI 项目 / 18 个异动 + 🎬 4 个视频新项目）
 - [2026-12-20](daily/2026-12-20.md) — 增量日报（11 个新晋 AI 项目 / 18 个异动 + 🎬 2 个视频新项目）
 - [2026-12-19](daily/2026-12-19.md) — 增量日报（11 个新晋 AI 项目 / 18 个异动 + 🎬 2 个视频新项目）
 - [2026-12-18](daily/2026-12-18.md) — 增量日报（10 个新晋 AI 项目 / 18 个异动 + 🎬 4 个视频新项目）
