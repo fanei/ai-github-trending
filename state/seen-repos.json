@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "repos": {
     "elementalsouls/Claude-BugHunter": {
       "first_seen": "2026-11-30",
@@ -123,8 +123,8 @@
     },
     "earendil-works/pi": {
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-23",
-      "stars": 128683,
+      "last_seen": "2026-12-24",
+      "stars": 129093,
       "source": "github-trending-ts"
     },
     "colbymchenry/codegraph": {
@@ -309,14 +309,14 @@
     },
     "Lightricks/LTX-2.5": {
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-23",
-      "stars": 16877,
+      "last_seen": "2026-12-24",
+      "stars": 17027,
       "source": "HF Video Trending"
     },
     "Wan-AI/Wan2.2-TI2V-5B": {
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-23",
-      "stars": 1279,
+      "last_seen": "2026-12-24",
+      "stars": 1290,
       "source": "HF Video Trending"
     },
     "apple/FastFrames-L": {
@@ -339,14 +339,14 @@
     },
     "heygen-com/hyperframes": {
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-23",
-      "stars": 112420,
+      "last_seen": "2026-12-24",
+      "stars": 113057,
       "source": "GitHub Video"
     },
     "OpenMontageInc/OpenMontage": {
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-23",
-      "stars": 90524,
+      "last_seen": "2026-12-24",
+      "stars": 90735,
       "source": "GitHub Video"
     },
     "browser-use/video-use": {
@@ -369,8 +369,8 @@
     },
     "openfilm/openfilm": {
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-22",
-      "stars": 11061,
+      "last_seen": "2026-12-24",
+      "stars": 11191,
       "source": "GitHub Video"
     },
     "wide-trace/open-higgsfield": {
@@ -423,8 +423,8 @@
     },
     "appwrite/appwrite": {
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-04",
-      "stars": 58819,
+      "last_seen": "2026-12-24",
+      "stars": 59299,
       "source": "github-trending-ts"
     },
     "tianma-if/edgeever": {
@@ -513,8 +513,8 @@
     },
     "OliviaRossi/Minimax-H3-Sulphur3-10Erosmax-SingularityV2-TriPrism-TurboFusion": {
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-23",
-      "stars": 306,
+      "last_seen": "2026-12-24",
+      "stars": 308,
       "source": "HF Video Trending"
     },
     "Ashmotv/H3-Style-Transfer-LoRA": {
@@ -603,8 +603,8 @@
     },
     "JuneYaooo/rea-video": {
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-22",
-      "stars": 20960,
+      "last_seen": "2026-12-24",
+      "stars": 21490,
       "source": "GitHub Video"
     },
     "krillinai/OpenCreator": {
@@ -633,8 +633,8 @@
     },
     "ArcReel/ArcReel": {
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-21",
-      "stars": 7719,
+      "last_seen": "2026-12-24",
+      "stars": 7787,
       "source": "GitHub Video"
     },
     "shinyobjectz/raea": {
@@ -759,8 +759,8 @@
     },
     "SulphurAI/Sulphur-2-base": {
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-23",
-      "stars": 2245,
+      "last_seen": "2026-12-24",
+      "stars": 2242,
       "source": "HF Video Trending"
     },
     "larryvrh/MiniMax-H3-Turbo-Lora": {
@@ -849,14 +849,14 @@
     },
     "harry0703/MoneyPrinterTurbo": {
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-23",
-      "stars": 150406,
+      "last_seen": "2026-12-24",
+      "stars": 150590,
       "source": "GitHub Video"
     },
     "nexu-io/open-design": {
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-23",
-      "stars": 113154,
+      "last_seen": "2026-12-24",
+      "stars": 113326,
       "source": "GitHub Video"
     },
     "Anil-matcha/Open-Generative-AI": {
@@ -1083,8 +1083,8 @@
     },
     "nextlevelbuilder/ui-ux-pro-max-skill": {
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-23",
-      "stars": 167682,
+      "last_seen": "2026-12-24",
+      "stars": 168904,
       "source": "github-trending-py"
     },
     "ethanplusai/sellbird": {
@@ -1113,8 +1113,8 @@
     },
     "vllm-project/vllm": {
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-10",
-      "stars": 98568,
+      "last_seen": "2026-12-24",
+      "stars": 99473,
       "source": "github-trending-py"
     },
     "PaddlePaddle/PaddleOCR": {
@@ -1281,8 +1281,8 @@
     },
     "glanderness/BeefTV": {
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-21",
-      "stars": 3013,
+      "last_seen": "2026-12-24",
+      "stars": 3069,
       "source": "github-video"
     },
     "Anil-matcha/HappyWan-API": {
@@ -1809,8 +1809,8 @@
     },
     "Orkas-AI/Orkas-VideoStudio": {
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
-      "stars": 575,
+      "last_seen": "2026-12-24",
+      "stars": 762,
       "source": "video-track"
     },
     "MachHongHai/HaizFlow": {
@@ -1881,8 +1881,8 @@
     },
     "GensPI/Vidu-S3": {
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-23",
-      "stars": 837,
+      "last_seen": "2026-12-24",
+      "stars": 833,
       "source": "HF Video Trending"
     },
     "sfumato-ai/MiniMax-H3-INT4": {
@@ -2007,14 +2007,14 @@
     },
     "sickn33/agentic-awesome-skills": {
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-23",
-      "stars": 54361,
+      "last_seen": "2026-12-24",
+      "stars": 54765,
       "source": "github-trending-py"
     },
     "nrwl/nx": {
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
-      "stars": 29525,
+      "last_seen": "2026-12-24",
+      "stars": 29532,
       "source": "github-trending-ts"
     },
     "vercel/ai": {
@@ -2151,8 +2151,8 @@
     },
     "Forget-C/Jellyfish": {
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
-      "stars": 7615,
+      "last_seen": "2026-12-24",
+      "stars": 7764,
       "source": "video-track"
     },
     "Jmh0527/Not-All-Teachers-Are-Reachable": {
@@ -2409,8 +2409,8 @@
     },
     "langchain-ai/deepagents": {
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
-      "stars": 31936,
+      "last_seen": "2026-12-24",
+      "stars": 32216,
       "source": "github-trending-py"
     },
     "Ar9av/obsidian-wiki": {
@@ -2427,8 +2427,8 @@
     },
     "anthropics/claude-code": {
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-23",
-      "stars": 160172,
+      "last_seen": "2026-12-24",
+      "stars": 160274,
       "source": "github-trending-ts"
     },
     "Bennettxai/FounderOS": {
@@ -2499,8 +2499,8 @@
     },
     "Lightricks/LTX-2.5-Diffusers": {
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-23",
-      "stars": 217,
+      "last_seen": "2026-12-24",
+      "stars": 222,
       "source": "HF Video Trending"
     },
     "xkqin/SpatialRT": {
@@ -3003,7 +3003,7 @@
     },
     "BobMcoy/MinimaxH3_Temporal_Upscaler4x": {
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-23",
+      "last_seen": "2026-12-24",
       "stars": 64,
       "source": "HF Video Trending"
     },
@@ -3105,8 +3105,8 @@
     },
     "beenuar/AiSOC": {
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17",
-      "stars": 9046,
+      "last_seen": "2026-12-24",
+      "stars": 9485,
       "source": "github-trending-py"
     },
     "oraios/serena": {
@@ -3657,8 +3657,8 @@
     },
     "google/GNM": {
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23",
-      "stars": 8502,
+      "last_seen": "2026-12-24",
+      "stars": 9133,
       "source": "github-trending"
     },
     "HiveForensics-AI/knolo-core": {
@@ -3735,7 +3735,7 @@
     },
     "Wan-AI/Wan2.1-T2V-1.3B": {
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-24",
       "stars": 724,
       "source": "HF Video Trending"
     },
@@ -3747,8 +3747,8 @@
     },
     "DataifyResearch/Minimax-h3_Singularity_V3": {
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23",
-      "stars": 306,
+      "last_seen": "2026-12-24",
+      "stars": 357,
       "source": "HF Video Trending"
     },
     "apple-aiml-research/ml-flint": {
@@ -3777,8 +3777,8 @@
     },
     "kalil0321/reverse-api-engineer": {
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-22",
-      "stars": 6820,
+      "last_seen": "2026-12-24",
+      "stars": 9001,
       "source": "github-trending-py"
     },
     "livekit/agents": {
@@ -3843,14 +3843,14 @@
     },
     "Wan-AI/Wan2.2-T2V-A14B": {
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-23",
-      "stars": 682,
+      "last_seen": "2026-12-24",
+      "stars": 683,
       "source": "HF Video Trending"
     },
     "tencent/HunyuanVideo-1.5": {
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-23",
-      "stars": 685,
+      "last_seen": "2026-12-24",
+      "stars": 691,
       "source": "HF Video Trending"
     },
     "vharness/veriDSH": {
@@ -3945,8 +3945,8 @@
     },
     "NVIDIA/NOCA": {
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-23",
-      "stars": 9565,
+      "last_seen": "2026-12-24",
+      "stars": 11476,
       "source": "github-trending-py"
     },
     "microsoft/agent-governance-toolkit": {
@@ -4047,14 +4047,14 @@
     },
     "google/skills": {
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "stars": 26857,
+      "last_seen": "2026-12-24",
+      "stars": 27191,
       "source": "github-trending"
     },
     "alibaba/open-code-review": {
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "stars": 60129,
+      "last_seen": "2026-12-24",
+      "stars": 60544,
       "source": "github-trending"
     },
     "Jakubantalik/transitions.dev": {
@@ -4065,8 +4065,8 @@
     },
     "sirkirby/unifi-mcp": {
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "stars": 1463,
+      "last_seen": "2026-12-24",
+      "stars": 1492,
       "source": "github-trending-py"
     },
     "NVIDIA/TensorRT-LLM": {
@@ -4101,8 +4101,8 @@
     },
     "vercel-labs/skills": {
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "stars": 44745,
+      "last_seen": "2026-12-24",
+      "stars": 44883,
       "source": "github-trending-ts"
     },
     "l0ng-ai/openidea": {
@@ -4161,8 +4161,8 @@
     },
     "ChaoyiHuang/sandswap": {
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "stars": 25,
+      "last_seen": "2026-12-24",
+      "stars": 26,
       "source": "hf-daily-papers"
     },
     "KlingAIResearch/WorldFlow": {
@@ -4218,6 +4218,156 @@
       "last_seen": "2026-12-23",
       "stars": 4,
       "source": "hf-daily-papers"
+    },
+    "mlflow/mlflow": {
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "stars": 29816,
+      "source": "github-trending"
+    },
+    "n8n-io/n8n": {
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "stars": 215261,
+      "source": "github-trending"
+    },
+    "huggingface/transformers": {
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "stars": 170184,
+      "source": "github-trending-py"
+    },
+    "streamlit/streamlit": {
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "stars": 46946,
+      "source": "github-trending-py"
+    },
+    "Lightning-AI/pytorch-lightning": {
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "stars": 31563,
+      "source": "github-trending-py"
+    },
+    "deepspeedai/DeepSpeed": {
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "stars": 43504,
+      "source": "github-trending-py"
+    },
+    "vercel-labs/zerolang": {
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "stars": 6024,
+      "source": "github-trending-ts"
+    },
+    "onlook-dev/onlook": {
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "stars": 28591,
+      "source": "github-trending-ts"
+    },
+    "supabase/supabase": {
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "stars": 116273,
+      "source": "github-trending-ts"
+    },
+    "Arroxy/Arroxy": {
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "stars": 963,
+      "source": "video-track"
+    },
+    "eudk/awesome-ai-tools": {
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "stars": 628,
+      "source": "video-track"
+    },
+    "aminulzisan/kinetic-reel-editor": {
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "stars": 102,
+      "source": "video-track"
+    },
+    "kentskooking/MiniMax-H3-Motion-LoRAs": {
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "stars": 20,
+      "source": "HF Video Trending"
+    },
+    "teee000/Roll-JEPA": {
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "stars": 608,
+      "source": "hf-daily-papers"
+    },
+    "ziplab/ZPressor": {
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "stars": 186,
+      "source": "hf-daily-papers"
+    },
+    "netease-youdao/Confucius4-T3PO": {
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "stars": 135,
+      "source": "hf-daily-papers"
+    },
+    "cvg/dmap": {
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "stars": 88,
+      "source": "hf-daily-papers"
+    },
+    "inclusionAI/Agent-Venus": {
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "stars": 37,
+      "source": "hf-daily-papers"
+    },
+    "ky-ji/OneFlow": {
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "stars": 24,
+      "source": "hf-daily-papers"
+    },
+    "ShuqiLu/LiveGeneBench": {
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "stars": 23,
+      "source": "hf-daily-papers"
+    },
+    "ant-research/Touch-AoE": {
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "stars": 8,
+      "source": "hf-daily-papers"
+    },
+    "nanogptpro/nanogptpro": {
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "stars": 8,
+      "source": "hf-daily-papers"
+    },
+    "Inception3D/ALBUM": {
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "stars": 6,
+      "source": "hf-daily-papers"
+    },
+    "WURO-AI/WorldRUA": {
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "stars": 4,
+      "source": "hf-daily-papers"
+    },
+    "erfanzar/inferrex": {
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "stars": null,
+      "source": "hacker-news"
     }
   }
 }
