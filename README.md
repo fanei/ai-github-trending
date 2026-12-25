@@ -11,19 +11,20 @@
 
 ## 最新一期
 
-- **最新日报**：[2026-12-24（9 个新晋 AI 项目 / 18 个异动 + 🎬 3 个视频新项目）](daily/2026-12-24.md)
+- **最新日报**：[2026-12-25（13 个新晋 AI 项目 / 18 个异动 + 🎬 0 个视频新项目）](daily/2026-12-25.md)
 - **最新周报**：[2026-W51（12/14 – 12/18：常青领跑 orca, skills · 周榜高增长 14 项 · 🎬 视频生成与剪辑专题）](weekly/2026-W51.md)
 
-### 2026-12-24 精选速览
+### 2026-12-25 精选速览
 
-- **GitHub 新晋项目**：[n8n-io/n8n](https://github.com/n8n-io/n8n)、[mlflow/mlflow](https://github.com/mlflow/mlflow)、[onlook-dev/onlook](https://github.com/onlook-dev/onlook)、[huggingface/transformers](https://github.com/huggingface/transformers) 等共 **9 个** AI 开源项目首次进入日报收录
-- **星数异动与里程碑**：[mattpocock/skills](https://github.com/mattpocock/skills)（+3,227⭐）、[stablyai/orca](https://github.com/stablyai/orca)（+2,970⭐）、[obra/superpowers](https://github.com/obra/superpowers)（+2,499⭐）
-- **HN 与论文动态**：[Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27)（1750 pts）、[Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/)（1571 pts）；HF Daily Papers 收录 **12 篇**附开源仓库论文
-- **🎬 AI 视频生成 & 剪辑赛道**：[Wan-AI/Wan2.2-TI2V-5B](https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B)、[Lightricks/LTX-2.5-Diffusers](https://huggingface.co/Lightricks/LTX-2.5-Diffusers)、[Arroxy/Arroxy](https://github.com/Arroxy/Arroxy)、[eudk/awesome-ai-tools](https://github.com/eudk/awesome-ai-tools) 等（HF 热门模型 12 个 / 视频新项目 3 个）
+- **GitHub 新晋项目**：[google-gemini/demolab](https://github.com/google-gemini/demolab)、[anthropics/skills](https://github.com/anthropics/skills)、[Thysrael/Horizon](https://github.com/Thysrael/Horizon)、[f/prompts.chat](https://github.com/f/prompts.chat) 等共 **13 个** AI 开源项目首次进入日报收录
+- **星数异动与里程碑**：[pingdotgg/t3code](https://github.com/pingdotgg/t3code)（+14,654⭐）、[stablyai/orca](https://github.com/stablyai/orca)（+5,927⭐）、[mattpocock/skills](https://github.com/mattpocock/skills)（+3,890⭐）
+- **HN 与论文动态**：[Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight)（1425 pts）、[Jensen Huang says Nvidia will now be a frontier AI model company](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda)（1175 pts）；HF Daily Papers 收录 **12 篇**附开源仓库论文
+- **🎬 AI 视频生成 & 剪辑赛道**：[Wan-AI/Wan2.2-TI2V-5B](https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B)、[Lightricks/LTX-2.5-Diffusers](https://huggingface.co/Lightricks/LTX-2.5-Diffusers) 等（HF 热门模型 12 个 / 视频新项目 0 个）
 
 ## 历史归档
 
 ### 日报（Daily）
+- [2026-12-25](daily/2026-12-25.md) — 增量日报（13 个新晋 AI 项目 / 18 个异动 + 🎬 0 个视频新项目）
 - [2026-12-24](daily/2026-12-24.md) — 增量日报（9 个新晋 AI 项目 / 18 个异动 + 🎬 3 个视频新项目）
 - [2026-12-23](daily/2026-12-23.md) — 增量日报（13 个新晋 AI 项目 / 18 个异动 + 🎬 4 个视频新项目）
 - [2026-12-22](daily/2026-12-22.md) — 增量日报（8 个新晋 AI 项目 / 18 个异动 + 🎬 1 个视频新项目）
