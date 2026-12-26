@@ -11,19 +11,20 @@
 
 ## 最新一期
 
-- **最新日报**：[2026-12-25（13 个新晋 AI 项目 / 18 个异动 + 🎬 0 个视频新项目）](daily/2026-12-25.md)
+- **最新日报**：[2026-12-26（9 个新晋 AI 项目 / 18 个异动 + 🎬 3 个视频新项目）](daily/2026-12-26.md)
 - **最新周报**：[2026-W52（12/21 – 12/25：常青领跑 orca, superpowers · 周榜高增长 14 项 · 🎬 视频生成与剪辑专题）](weekly/2026-W52.md)
 
-### 2026-12-25 精选速览
+### 2026-12-26 精选速览
 
-- **GitHub 新晋项目**：[google-gemini/demolab](https://github.com/google-gemini/demolab)、[anthropics/skills](https://github.com/anthropics/skills)、[Thysrael/Horizon](https://github.com/Thysrael/Horizon)、[f/prompts.chat](https://github.com/f/prompts.chat) 等共 **13 个** AI 开源项目首次进入日报收录
-- **星数异动与里程碑**：[pingdotgg/t3code](https://github.com/pingdotgg/t3code)（+14,654⭐）、[stablyai/orca](https://github.com/stablyai/orca)（+5,927⭐）、[mattpocock/skills](https://github.com/mattpocock/skills)（+3,890⭐）
-- **HN 与论文动态**：[Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight)（1425 pts）、[Jensen Huang says Nvidia will now be a frontier AI model company](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda)（1175 pts）；HF Daily Papers 收录 **12 篇**附开源仓库论文
-- **🎬 AI 视频生成 & 剪辑赛道**：[Wan-AI/Wan2.2-TI2V-5B](https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B)、[Lightricks/LTX-2.5-Diffusers](https://huggingface.co/Lightricks/LTX-2.5-Diffusers) 等（HF 热门模型 12 个 / 视频新项目 0 个）
+- **GitHub 新晋项目**：[ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)、[Gamer92000/echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist)、[0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)、[future-agi/future-agi](https://github.com/future-agi/future-agi) 等共 **9 个** AI 开源项目首次进入日报收录
+- **星数异动与里程碑**：[mattpocock/skills](https://github.com/mattpocock/skills)（+4,426⭐）、[thesysdev/openui](https://github.com/thesysdev/openui)（+4,119⭐）、[cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)（+3,667⭐）
+- **HN 与论文动态**：[Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight)（1912 pts）、[Inference Cooperative](https://docs.inference.coop/)（344 pts）；HF Daily Papers 收录 **12 篇**附开源仓库论文
+- **🎬 AI 视频生成 & 剪辑赛道**：[Wan-AI/Wan2.2-TI2V-5B](https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B)、[Lightricks/LTX-2.5-Diffusers](https://huggingface.co/Lightricks/LTX-2.5-Diffusers)、[doorlessai/stickman-video-director](https://github.com/doorlessai/stickman-video-director)、[duckmartians/G-Labs-Studio](https://github.com/duckmartians/G-Labs-Studio) 等（HF 热门模型 12 个 / 视频新项目 3 个）
 
 ## 历史归档
 
 ### 日报（Daily）
+- [2026-12-26](daily/2026-12-26.md) — 增量日报（9 个新晋 AI 项目 / 18 个异动 + 🎬 3 个视频新项目）
 - [2026-12-25](daily/2026-12-25.md) — 增量日报（13 个新晋 AI 项目 / 18 个异动 + 🎬 0 个视频新项目）
 - [2026-12-24](daily/2026-12-24.md) — 增量日报（9 个新晋 AI 项目 / 18 个异动 + 🎬 3 个视频新项目）
 - [2026-12-23](daily/2026-12-23.md) — 增量日报（13 个新晋 AI 项目 / 18 个异动 + 🎬 4 个视频新项目）
