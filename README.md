@@ -11,19 +11,20 @@
 
 ## 最新一期
 
-- **最新日报**：[2026-12-27（10 个新晋 AI 项目 / 18 个异动 + 🎬 1 个视频新项目）](daily/2026-12-27.md)
+- **最新日报**：[2026-12-28（8 个新晋 AI 项目 / 18 个异动 + 🎬 3 个视频新项目）](daily/2026-12-28.md)
 - **最新周报**：[2026-W52（12/21 – 12/25：常青领跑 orca, superpowers · 周榜高增长 14 项 · 🎬 视频生成与剪辑专题）](weekly/2026-W52.md)
 
-### 2026-12-27 精选速览
+### 2026-12-28 精选速览
 
-- **GitHub 新晋项目**：[anthropics/claude-code-action](https://github.com/anthropics/claude-code-action)、[agegr/pi-web](https://github.com/agegr/pi-web)、[opendatalab/MinerU](https://github.com/opendatalab/MinerU)、[yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) 等共 **10 个** AI 开源项目首次进入日报收录
-- **星数异动与里程碑**：[mattpocock/skills](https://github.com/mattpocock/skills)（+4,964⭐）、[affaan-m/ECC](https://github.com/affaan-m/ECC)（+3,438⭐）、[Thysrael/Horizon](https://github.com/Thysrael/Horizon)（+2,699⭐）
-- **HN 与论文动态**：[Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)（953 pts）、[If using Opus 5.6, check your projects and skills with a different provider](https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/)（572 pts）；HF Daily Papers 收录 **12 篇**附开源仓库论文
-- **🎬 AI 视频生成 & 剪辑赛道**：[Wan-AI/Wan2.2-TI2V-5B](https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B)、[Wan-AI/Wan2.2-T2V-A14B](https://huggingface.co/Wan-AI/Wan2.2-T2V-A14B)、[dsd2077/CyberVerse](https://github.com/dsd2077/CyberVerse) 等（HF 热门模型 12 个 / 视频新项目 1 个）
+- **GitHub 新晋项目**：[NVIDIA/warp](https://github.com/NVIDIA/warp)、[openai/whisper](https://github.com/openai/whisper)、[lusor-ai/lusor](https://github.com/lusor-ai/lusor)、[anhao/ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh) 等共 **8 个** AI 开源项目首次进入日报收录
+- **星数异动与里程碑**：[Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)（+8,705⭐）、[affaan-m/ECC](https://github.com/affaan-m/ECC)（+4,146⭐）、[ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)（+3,998⭐）
+- **HN 与论文动态**：[Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)（1182 pts）、[Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657)（1100 pts）；HF Daily Papers 收录 **12 篇**附开源仓库论文
+- **🎬 AI 视频生成 & 剪辑赛道**：[Wan-AI/Wan2.2-TI2V-5B](https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B)、[SulphurAI/Sulphur-2-base](https://huggingface.co/SulphurAI/Sulphur-2-base)、[anhao/ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh)、[AbrahamPaulJ/nightmare-mobile](https://github.com/AbrahamPaulJ/nightmare-mobile) 等（HF 热门模型 12 个 / 视频新项目 3 个）
 
 ## 历史归档
 
 ### 日报（Daily）
+- [2026-12-28](daily/2026-12-28.md) — 增量日报（8 个新晋 AI 项目 / 18 个异动 + 🎬 3 个视频新项目）
 - [2026-12-27](daily/2026-12-27.md) — 增量日报（10 个新晋 AI 项目 / 18 个异动 + 🎬 1 个视频新项目）
 - [2026-12-26](daily/2026-12-26.md) — 增量日报（9 个新晋 AI 项目 / 18 个异动 + 🎬 3 个视频新项目）
 - [2026-12-25](daily/2026-12-25.md) — 增量日报（13 个新晋 AI 项目 / 18 个异动 + 🎬 0 个视频新项目）
