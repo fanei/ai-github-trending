@@ -11,19 +11,20 @@
 
 ## 最新一期
 
-- **最新日报**：[2026-12-29（5 个新晋 AI 项目 / 18 个异动 + 🎬 1 个视频新项目）](daily/2026-12-29.md)
+- **最新日报**：[2026-12-30（5 个新晋 AI 项目 / 18 个异动 + 🎬 1 个视频新项目）](daily/2026-12-30.md)
 - **最新周报**：[2026-W52（12/21 – 12/25：常青领跑 orca, superpowers · 周榜高增长 14 项 · 🎬 视频生成与剪辑专题）](weekly/2026-W52.md)
 
-### 2026-12-29 精选速览
+### 2026-12-30 精选速览
 
-- **GitHub 新晋项目**：[thisnick/agent-wechat](https://github.com/thisnick/agent-wechat)、[Companion-Inc/feynman](https://github.com/Companion-Inc/feynman)、[SimplifyJobs/Summer2027-Internships](https://github.com/SimplifyJobs/Summer2027-Internships)、[Hacker-Valley-Media/Interceptor](https://github.com/Hacker-Valley-Media/Interceptor) 等共 **5 个** AI 开源项目首次进入日报收录
-- **星数异动与里程碑**：[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)（+9,479⭐）、[stablyai/orca](https://github.com/stablyai/orca)（+5,565⭐）、[affaan-m/ECC](https://github.com/affaan-m/ECC)（+4,824⭐）
-- **HN 与论文动态**：[Anthropic is stealing researchers' work and banning their accounts?](https://twitter.com/centendwiz/status/2137249654743941211)（1970 pts）、[Time to DeClaude](https://de-claude.net/)（1623 pts）；HF Daily Papers 收录 **12 篇**附开源仓库论文
-- **🎬 AI 视频生成 & 剪辑赛道**：[sand-ai/MAGI-2](https://huggingface.co/sand-ai/MAGI-2)、[Alissonerdx/MAGI-2-ComfyUI](https://huggingface.co/Alissonerdx/MAGI-2-ComfyUI)、[imMamdouhaboammar/motion-graphics-skills](https://github.com/imMamdouhaboammar/motion-graphics-skills) 等（HF 热门模型 12 个 / 视频新项目 1 个）
+- **GitHub 新晋项目**：[pbakaus/impeccable](https://github.com/pbakaus/impeccable)、[infiniflow/ragflow](https://github.com/infiniflow/ragflow)、[bytedance/deer-flow](https://github.com/bytedance/deer-flow)、[EthanYoQ/Pagekin](https://github.com/EthanYoQ/Pagekin) 等共 **5 个** AI 开源项目首次进入日报收录
+- **星数异动与里程碑**：[stablyai/orca](https://github.com/stablyai/orca)（+8,477⭐）、[mattpocock/skills](https://github.com/mattpocock/skills)（+8,140⭐）、[ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)（+6,790⭐）
+- **HN 与论文动态**：[Unauthorized exfiltration from a testing environment](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)（1634 pts）、[I'm starting to feel like I need a lawyer present when talking to Claude](https://twitter.com/dennisivy11/status/2137618379943084101)（938 pts）；HF Daily Papers 收录 **12 篇**附开源仓库论文
+- **🎬 AI 视频生成 & 剪辑赛道**：[sand-ai/MAGI-2](https://huggingface.co/sand-ai/MAGI-2)、[Alissonerdx/MAGI-2-ComfyUI](https://huggingface.co/Alissonerdx/MAGI-2-ComfyUI)、[engenheirodevideo/get-brolls](https://github.com/engenheirodevideo/get-brolls) 等（HF 热门模型 12 个 / 视频新项目 1 个）
 
 ## 历史归档
 
 ### 日报（Daily）
+- [2026-12-30](daily/2026-12-30.md) — 增量日报（5 个新晋 AI 项目 / 18 个异动 + 🎬 1 个视频新项目）
 - [2026-12-29](daily/2026-12-29.md) — 增量日报（5 个新晋 AI 项目 / 18 个异动 + 🎬 1 个视频新项目）
 - [2026-12-28](daily/2026-12-28.md) — 增量日报（8 个新晋 AI 项目 / 18 个异动 + 🎬 3 个视频新项目）
 - [2026-12-27](daily/2026-12-27.md) — 增量日报（10 个新晋 AI 项目 / 18 个异动 + 🎬 1 个视频新项目）
