@@ -11,19 +11,20 @@
 
 ## 最新一期
 
-- **最新日报**：[2026-12-31（5 个新晋 AI 项目 / 18 个异动 + 🎬 1 个视频新项目）](daily/2026-12-31.md)
+- **最新日报**：[2027-01-01（6 个新晋 AI 项目 / 18 个异动 + 🎬 4 个视频新项目）](daily/2027-01-01.md)
 - **最新周报**：[2026-W52（12/21 – 12/25：常青领跑 orca, superpowers · 周榜高增长 14 项 · 🎬 视频生成与剪辑专题）](weekly/2026-W52.md)
 
-### 2026-12-31 精选速览
+### 2027-01-01 精选速览
 
-- **GitHub 新晋项目**：[coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills)、[NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector)、[tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills)、[rlaope/oh-my-hermes](https://github.com/rlaope/oh-my-hermes) 等共 **5 个** AI 开源项目首次进入日报收录
-- **星数异动与里程碑**：[stablyai/orca](https://github.com/stablyai/orca)（+11,281⭐）、[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)（+9,102⭐）、[ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)（+8,102⭐）
-- **HN 与论文动态**：[How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/)（958 pts）、[Shrooms.md – recreational drugs for your agent](https://github.com/xraymemory/shrooms.md)（519 pts）；HF Daily Papers 收录 **12 篇**附开源仓库论文
-- **🎬 AI 视频生成 & 剪辑赛道**：[sand-ai/MAGI-2](https://huggingface.co/sand-ai/MAGI-2)、[Alissonerdx/MAGI-2-ComfyUI](https://huggingface.co/Alissonerdx/MAGI-2-ComfyUI)、[6v17/VideoSeek](https://github.com/6v17/VideoSeek) 等（HF 热门模型 12 个 / 视频新项目 1 个）
+- **GitHub 新晋项目**：[hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet)、[huggingface/speech-to-speech](https://github.com/huggingface/speech-to-speech)、[headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom)、[MakazhanAlpamys/Soup](https://github.com/MakazhanAlpamys/Soup) 等共 **6 个** AI 开源项目首次进入日报收录
+- **星数异动与里程碑**：[stablyai/orca](https://github.com/stablyai/orca)（+13,037⭐）、[nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)（+3,413⭐）、[nexu-io/openmotion](https://github.com/nexu-io/openmotion)（+2,907⭐）
+- **HN 与论文动态**：[ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)（1385 pts）、[Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence)（867 pts）；HF Daily Papers 收录 **12 篇**附开源仓库论文
+- **🎬 AI 视频生成 & 剪辑赛道**：[sand-ai/MAGI-2](https://huggingface.co/sand-ai/MAGI-2)、[Alissonerdx/MAGI-2-ComfyUI](https://huggingface.co/Alissonerdx/MAGI-2-ComfyUI)、[destacalestari56/wan-motion-review](https://github.com/destacalestari56/wan-motion-review)、[SnowLeopard-Elysia/SnowLeopard-Vision](https://github.com/SnowLeopard-Elysia/SnowLeopard-Vision) 等（HF 热门模型 12 个 / 视频新项目 4 个）
 
 ## 历史归档
 
 ### 日报（Daily）
+- [2027-01-01](daily/2027-01-01.md) — 增量日报（6 个新晋 AI 项目 / 18 个异动 + 🎬 4 个视频新项目）
 - [2026-12-31](daily/2026-12-31.md) — 增量日报（5 个新晋 AI 项目 / 18 个异动 + 🎬 1 个视频新项目）
 - [2026-12-30](daily/2026-12-30.md) — 增量日报（5 个新晋 AI 项目 / 18 个异动 + 🎬 1 个视频新项目）
 - [2026-12-29](daily/2026-12-29.md) — 增量日报（5 个新晋 AI 项目 / 18 个异动 + 🎬 1 个视频新项目）
