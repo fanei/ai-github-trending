@@ -11,19 +11,20 @@
 
 ## 最新一期
 
-- **最新日报**：[2027-01-01（6 个新晋 AI 项目 / 18 个异动 + 🎬 4 个视频新项目）](daily/2027-01-01.md)
+- **最新日报**：[2027-01-02（8 个新晋 AI 项目 / 18 个异动 + 🎬 1 个视频新项目）](daily/2027-01-02.md)
 - **最新周报**：[2026-W53（12/28 – 01/01：Agent技能生态全面爆发，多模态创作与智能化开发工具领跑开源热潮）](weekly/2026-W53.md)
 
-### 2027-01-01 精选速览
+### 2027-01-02 精选速览
 
-- **GitHub 新晋项目**：[hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet)、[huggingface/speech-to-speech](https://github.com/huggingface/speech-to-speech)、[headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom)、[MakazhanAlpamys/Soup](https://github.com/MakazhanAlpamys/Soup) 等共 **6 个** AI 开源项目首次进入日报收录
-- **星数异动与里程碑**：[stablyai/orca](https://github.com/stablyai/orca)（+13,037⭐）、[nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)（+3,413⭐）、[nexu-io/openmotion](https://github.com/nexu-io/openmotion)（+2,907⭐）
-- **HN 与论文动态**：[ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)（1385 pts）、[Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence)（867 pts）；HF Daily Papers 收录 **12 篇**附开源仓库论文
-- **🎬 AI 视频生成 & 剪辑赛道**：[sand-ai/MAGI-2](https://huggingface.co/sand-ai/MAGI-2)、[Alissonerdx/MAGI-2-ComfyUI](https://huggingface.co/Alissonerdx/MAGI-2-ComfyUI)、[destacalestari56/wan-motion-review](https://github.com/destacalestari56/wan-motion-review)、[SnowLeopard-Elysia/SnowLeopard-Vision](https://github.com/SnowLeopard-Elysia/SnowLeopard-Vision) 等（HF 热门模型 12 个 / 视频新项目 4 个）
+- **GitHub 新晋项目**：[DavidHDev/react-bits](https://github.com/DavidHDev/react-bits)、[NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator)、[t8y2/motty](https://github.com/t8y2/motty)、[stanfordnlp/dspy](https://github.com/stanfordnlp/dspy) 等共 **8 个** AI 开源项目首次进入日报收录
+- **星数异动与里程碑**：[stablyai/orca](https://github.com/stablyai/orca)（+14,706⭐）、[ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)（+10,802⭐）、[nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)（+4,025⭐）
+- **HN 与论文动态**：[River-1-Base: 2.66T-parameter open-weight model](https://river.ai/river-1-base)（1107 pts）、[Ask HN: What career will you switch to when AI replaces developers?](https://news.ycombinator.com/item?id=51146328)（517 pts）；HF Daily Papers 收录 **12 篇**附开源仓库论文
+- **🎬 AI 视频生成 & 剪辑赛道**：[sand-ai/MAGI-2](https://huggingface.co/sand-ai/MAGI-2)、[Alissonerdx/MAGI-2-ComfyUI](https://huggingface.co/Alissonerdx/MAGI-2-ComfyUI)、[hoodini/yuv-studio](https://github.com/hoodini/yuv-studio) 等（HF 热门模型 12 个 / 视频新项目 1 个）
 
 ## 历史归档
 
 ### 日报（Daily）
+- [2027-01-02](daily/2027-01-02.md) — 增量日报（8 个新晋 AI 项目 / 18 个异动 + 🎬 1 个视频新项目）
 - [2027-01-01](daily/2027-01-01.md) — 增量日报（6 个新晋 AI 项目 / 18 个异动 + 🎬 4 个视频新项目）
 - [2026-12-31](daily/2026-12-31.md) — 增量日报（5 个新晋 AI 项目 / 18 个异动 + 🎬 1 个视频新项目）
 - [2026-12-30](daily/2026-12-30.md) — 增量日报（5 个新晋 AI 项目 / 18 个异动 + 🎬 1 个视频新项目）
